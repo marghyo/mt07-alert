@@ -8,6 +8,9 @@ on:
       samples:
         description: "Invia N annunci di esempio per testare il bot (0 = no)"
         default: "0"
+      solo_fonte:
+        description: "Solo le fonti che contengono questo testo, es. dealer, subito (vuoto = tutte)"
+        default: ""
 
 permissions:
   contents: write                # serve per salvare seen.json nel repo
@@ -36,6 +39,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           SEND_SAMPLES: ${{ github.event.inputs.samples || '0' }}
+          ONLY_SOURCE: ${{ github.event.inputs.solo_fonte || '' }}
         run: python alert.py
 
       - name: Salva stato (seen.json)
