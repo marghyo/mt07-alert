@@ -1575,13 +1575,12 @@
 "warned": false
 },
 "dealer:Moto & Sport": {
-"err": "ConnectionError su https://www.motoesport.it/ritiro-moto-e-scooter-usati-milano.htm",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Sighel": {
 "err": "ConnectTimeout su https://sighel.it/veicoli-ad-uso-commerciale",
-"fails": 3,
+"fails": 4,
 "warned": false
 },
 "dealer:V-Motors": {
@@ -1590,7 +1589,7 @@
 },
 "dealer:Zanuso": {
 "err": "HTTP 403 su https://www.zanuso.com/usato/",
-"fails": 3,
+"fails": 4,
 "warned": false
 }
 },
@@ -1864,6 +1863,10 @@
 "d": "2026-12-02",
 "p": 4600
 },
+"dealer:Avanzi Moto:https://avanzimoto.it/moto/yamaha-mt-07-10085097": {
+"d": "2026-12-02",
+"p": 6590
+},
 "dealer:Beppe Moto:https://beppemoto.it/vetrina-usato/yamaha-mt-07": {
 "d": "2026-12-02",
 "p": null
@@ -1872,9 +1875,17 @@
 "d": "2026-12-02",
 "p": 6800
 },
+"dealer:Bontempi Moto:https://bontempimoto.it/moto/usate/brescia/yamaha/mt-07/benzina/1/1000478967": {
+"d": "2026-12-02",
+"p": 6900
+},
 "dealer:Cavamotor Racing:https://cavamotor.it/occasioni/349/mt07-my2023": {
 "d": "2026-12-02",
 "p": 6000
+},
+"dealer:Sembenini Moto Trento:https://sembeninimoto.it/moto/usate/verona/yamaha/mt-07/benzina/1/1000490210": {
+"d": "2026-12-02",
+"p": 6700
 },
 "generic:Dueruote.it:https://dueruote.it/moto-usate/annuncio/yamaha-mt-07-55109": {
 "d": "2026-12-02",
