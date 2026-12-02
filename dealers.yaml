@@ -78,7 +78,7 @@
   location: Monza
   dist_km: 20
 - name: Honda point
-  url: https://www.hondapoint.com/moto/usate/?make=Honda&model=Gold+Wing&type=KM0|NEW
+  url: https://www.hondapoint.com/moto/tutte-tipologie/tutte-citta/yamaha/mt-07/
   location: Monza
   dist_km: 20
 - name: William Moto
@@ -198,7 +198,7 @@
   location: ''
   dist_km: 68
 - name: Bontempi Moto
-  url: https://www.bontempimoto.it/moto/nuove-pronta-consegna+usate+km0/
+  url: https://www.bontempimoto.it/moto/tutte-tipologie/tutte-citta/yamaha/mt-07/
   location: Brescia
   dist_km: 68
 - name: Harley-Davidson Brescia
@@ -250,7 +250,7 @@
   location: Torino
   dist_km: 138
 - name: Harley-Davidson American Clan Torino
-  url: https://catalanogroup.eu/american-clan/moto-usate-pronta-consegna-a-torino/
+  url: https://catalanogroup.eu/moto/tutte-tipologie/tutte-citta/yamaha/mt-07/
   location: Torino
   dist_km: 139
 - name: Gilardi Moto
@@ -290,7 +290,7 @@
   location: ''
   dist_km: 152
 - name: Sembenini Moto Trento
-  url: https://www.sembeninimoto.it/moto/nuove-pronta-consegna+usate+km0/
+  url: https://www.sembeninimoto.it/moto/tutte-tipologie/tutte-citta/yamaha/mt-07/
   location: ''
   dist_km: 153
 - name: Lucianomoto
