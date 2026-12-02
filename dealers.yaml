@@ -25,9 +25,10 @@
   url: http://www.radicimoto.it/usato.html
   location: Varese
   dist_km: 61
-# Zanuso (Altavilla Vicentina, 161 km): il sito blocca i server di GitHub (Cloudflare, errore 403),
-# quindi non si puo' controllare da qui. Ha spesso molte MT-07: guardalo a mano o con Distill.io.
-#   https://www.zanuso.com/usato/
+- name: Zanuso
+  url: https://www.zanuso.com/usato/
+  location: Altavilla Vicentina (VI)
+  dist_km: 161
 - name: Boano Moto
   url: https://www.boano.com/
   location: ''
@@ -77,7 +78,7 @@
   location: Monza
   dist_km: 20
 - name: Honda point
-  url: https://www.hondapoint.com/moto/tutte-tipologie/tutte-citta/yamaha/mt-07/
+  url: https://www.hondapoint.com/moto/usate/?make=Honda&model=Gold+Wing&type=KM0|NEW
   location: Monza
   dist_km: 20
 - name: William Moto
@@ -197,7 +198,7 @@
   location: ''
   dist_km: 68
 - name: Bontempi Moto
-  url: https://www.bontempimoto.it/moto/tutte-tipologie/tutte-citta/yamaha/mt-07/
+  url: https://www.bontempimoto.it/moto/nuove-pronta-consegna+usate+km0/
   location: Brescia
   dist_km: 68
 - name: Harley-Davidson Brescia
@@ -249,7 +250,7 @@
   location: Torino
   dist_km: 138
 - name: Harley-Davidson American Clan Torino
-  url: https://catalanogroup.eu/moto/tutte-tipologie/tutte-citta/yamaha/mt-07/
+  url: https://catalanogroup.eu/american-clan/moto-usate-pronta-consegna-a-torino/
   location: Torino
   dist_km: 139
 - name: Gilardi Moto
@@ -284,9 +285,12 @@
   url: https://www.harleydavidsontrento.it/category/usato-harley/
   location: Trento
   dist_km: 152
-# Sighel: pagina sbagliata (veicoli commerciali) e non risponde ai server di GitHub, tolto.
+- name: Sighel
+  url: https://sighel.it/veicoli-ad-uso-commerciale
+  location: ''
+  dist_km: 152
 - name: Sembenini Moto Trento
-  url: https://www.sembeninimoto.it/moto/tutte-tipologie/tutte-citta/yamaha/mt-07/
+  url: https://www.sembeninimoto.it/moto/nuove-pronta-consegna+usate+km0/
   location: ''
   dist_km: 153
 - name: Lucianomoto

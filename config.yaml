@@ -142,21 +142,13 @@ sources:
   # Portali minori e siti dei concessionari: parser "generico".
   # Per ogni pagina trova i link agli annunci MT-07 e ne estrae prezzo/km/anno/foto.
   #   link_pattern (opzionale): regex che l'URL dell'annuncio deve rispettare
-  #   page_url + pages (opzionali): pagine successive ({n} = numero pagina); si ferma da solo all'ultima
   #   location   (opzionale): per i concessionari, la citta' (solo informativa)
-  # Nota: se cambi il "name" di una fonte, al giro dopo viene ri-memorizzata in silenzio.
   generic:
-    - name: "Dueruote.it"
-      # ordine non cronologico e non modificabile da link: leggo tutte le pagine (~3)
+    - name: "Dueruote"
       url: "https://www.dueruote.it/moto-usate/annunci/marca-yamaha/modello-mt-07"
-      page_url: "https://www.dueruote.it/moto-usate/annunci/marca-yamaha/modello-mt-07?page={n}"
-      pages: 6
       link_pattern: '/moto-usate/annuncio/'
-    - name: "inSella.it"
-      # "--ord_new" = ordinati dai piu' recenti (l'ordine predefinito "piu' rilevanti" ruota nel tempo)
-      url: "https://annunci.insella.it/ricerca/marca_yamaha--modello_mt-07--tipo_usato--ord_new"
-      page_url: "https://annunci.insella.it/ricerca/marca_yamaha--modello_mt-07--tipo_usato--ord_new--page_{n}"
-      pages: 2
+    - name: "inSella"
+      url: "https://annunci.insella.it/moto-usate/yamaha-mt-07"
       link_pattern: '/moto-usate/.+-\d{4,}$'
     - name: "Motomercato"
       url: "https://www.motomercato.it/annunci?q=mt-07"
