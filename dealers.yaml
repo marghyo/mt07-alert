@@ -1,0 +1,395 @@
+# Pagine 'usato/pronta consegna' dei concessionari monitorate da alert.py.
+# Generato da tools/trova_concessionari.py: cancella le righe che non ti interessano,
+# aggiungine altre a mano con lo stesso formato (name / url / location).
+- name: Ricci Moto
+  url: https://riccimoto.it/proposte-moto?condition=moto-usate
+  location: Borgosatollo
+  dist_km: 67
+- name: Cavamotor Racing
+  url: https://cavamotor.it/occasioni-moto-nuove-usate-ktm-beta-torino-biella
+  location: Leini
+  dist_km: 135
+- name: Beppe Moto
+  url: https://beppemoto.it/category/vetrina-usato/
+  location: Moncalieri
+  dist_km: 144
+- name: Bientinesi
+  url: https://www.gruppobientinesi.it/usato-premium
+  location: ''
+  dist_km: 220
+- name: Cirw Line
+  url: https://www.cirwonline.com/offerta.aspx
+  location: Mozzate
+  dist_km: 45
+- name: Radicimoto
+  url: http://www.radicimoto.it/usato.html
+  location: Varese
+  dist_km: 61
+- name: Zanuso
+  url: https://www.zanuso.com/usato/
+  location: Altavilla Vicentina (VI)
+  dist_km: 161
+- name: Boano Moto
+  url: https://www.boano.com/
+  location: ''
+  dist_km: 191
+- name: Ferrando Motor Pisa
+  url: https://www.gruppoferrando.it/it/seconda-ruota/2/usato/3830/r-1200-st-
+  location: ''
+  dist_km: 205
+- name: Motor Champion s.n.c.
+  url: https://www.motorchampion.com/veicoli-usati/
+  location: Maserada sul Piave
+  dist_km: 230
+- name: Northern Growl Garage
+  url: https://www.northerngrowlgarage.com/harley-davidson-usate/
+  location: Cernusco sul Naviglio
+  dist_km: 11
+- name: Giovanelli
+  url: https://www.giovanellimoto.it/usato/
+  location: Milano
+  dist_km: 17
+- name: Moto & Sport
+  url: https://www.motoesport.it/ritiro-moto-e-scooter-usati-milano.htm
+  location: Milano
+  dist_km: 18
+- name: Ducati Milano
+  url: https://ducatimilano.it/usato
+  location: ''
+  dist_km: 18
+- name: Milano Moto
+  url: https://milanomoto.it/catalogo/usato/r-12/
+  location: Milano
+  dist_km: 18
+- name: Nortech Moto
+  url: https://nortechmoto.it/?page_id=169
+  location: Milano
+  dist_km: 18
+- name: Royal Enfield
+  url: https://www.royalenfieldmilano.it/
+  location: Milano
+  dist_km: 18
+- name: Ducati Monza
+  url: https://ducatimonza.it/promozioni_scrambler/
+  location: Monza
+  dist_km: 19
+- name: Piazza Cicli
+  url: http://www.piazzino.it/?page_id=16
+  location: Monza
+  dist_km: 20
+- name: Honda point
+  url: https://www.hondapoint.com/moto/usate/?make=Honda&model=Gold+Wing&type=KM0|NEW
+  location: Monza
+  dist_km: 20
+- name: William Moto
+  url: https://www.williammoto.com/it/category/moto-usato/
+  location: ''
+  dist_km: 20
+- name: Pogliani
+  url: https://pogliani.com/usato
+  location: Cinisello Balsamo
+  dist_km: 20
+- name: MosoStar
+  url: https://www.motostar.it/promozioni-e-offerte/
+  location: ''
+  dist_km: 21
+- name: Harley-Davidson Gate32 Milano
+  url: https://www.hd-gate32milano.com/usato-harley-davidson-milano/
+  location: Milano
+  dist_km: 23
+- name: Super Bike
+  url: https://www.superbikemilano.it/il-nostro-usato/
+  location: ''
+  dist_km: 23
+- name: GoldWing Point
+  url: https://goldwingpoint.com/altre-moto/
+  location: Arcore
+  dist_km: 24
+- name: Fuori di Moto SAS di Moscardo Diego
+  url: https://www.fuoridimoto.eu/home/moto-e-scooter-usati/outlet-offerte/
+  location: ''
+  dist_km: 25
+- name: Somaschini moto
+  url: http://www.somaschinimoto.it/
+  location: Desio
+  dist_km: 28
+- name: V-Motors
+  url: https://vmotors.it/site/usato
+  location: Triuggio
+  dist_km: 29
+- name: Valter Moto
+  url: https://valtermotogroup.com/usato-e-km-zero/
+  location: Seregno
+  dist_km: 29
+- name: Skorpion motors
+  url: https://www.skorpionmotors.it/it/vetrina-prodotti.php?fn=Usato
+  location: Cesano Maderno
+  dist_km: 30
+- name: Aroni Moto
+  url: https://www.aronimoto.it/index.php?id_category=5&controller=category&id_lang=1
+  location: ''
+  dist_km: 32
+- name: Le Motò
+  url: https://www.lemotoracing.it/usatogarantito/
+  location: Missaglia
+  dist_km: 33
+- name: Triumph Bergamo
+  url: https://www.triumphbergamo.it/moto/usate/triumph
+  location: Bergamo
+  dist_km: 35
+- name: KTM Farioli
+  url: https://ktmfarioli.com/shop/67/selle?filters[availability][available]=1
+  location: Bergamo
+  dist_km: 39
+- name: MILLEPERCENTO MOTO GUZZI
+  url: http://millepercento.com/it/moto/usate
+  location: Alzate Brianza
+  dist_km: 41
+- name: Harley-Davidson Bergamo
+  url: https://www.harley-davidson-bergamo.com/it/usato
+  location: San Paolo d'Argon
+  dist_km: 42
+- name: Toso Moto
+  url: https://www.tosomoto.it/servizi/moto-usate/
+  location: Pescate
+  dist_km: 45
+- name: Ceriani Moto
+  url: https://annunci.cerianimoto.it/lista-veicoli/
+  location: Castellanza
+  dist_km: 46
+- name: Meca Motor S.r.l.
+  url: https://www.mecamotor.it/acquista-una-moto-usata/
+  location: Mozzate
+  dist_km: 46
+- name: G. Moto
+  url: https://www.gmoto.it/moto-usate/
+  location: Beregazzo con Figliaro
+  dist_km: 52
+- name: Lando Nobile
+  url: https://www.landonobile.com/usato.htm
+  location: ''
+  dist_km: 56
+- name: Agostini Mandello
+  url: https://agostinimandello.com/promozioni-concessionaria-moto-guzzi-aprilia/
+  location: Mandello del Lario
+  dist_km: 56
+- name: Avanzi Moto
+  url: https://www.avanzimoto.it/usato
+  location: Bagnolo Mella
+  dist_km: 61
+- name: Bassi Moto
+  url: https://www.bassimoto.it/promozioni
+  location: Novara
+  dist_km: 62
+- name: Bike House
+  url: https://bikehousegroup.com/bmw-ce-04-in-promo-bonus-fino-a-1-650e-da-bike-house-como-offerte-bmw-motorrad-2026/
+  location: Varese
+  dist_km: 63
+- name: Galvanone Moto
+  url: https://www.motogalvanone.it/moto-usate-2/
+  location: Somma Lombardo
+  dist_km: 63
+- name: CMT Motor
+  url: https://www.cmtmotor.com/it-it/ricerca-moto-usate?StoreId=VRS-VA
+  location: ''
+  dist_km: 66
+- name: Dainese Store Brescia
+  url: https://www.dainese.com/it/it/custom-works-promotion.html
+  location: ''
+  dist_km: 68
+- name: Bontempi Moto
+  url: https://www.bontempimoto.it/moto/nuove-pronta-consegna+usate+km0/
+  location: Brescia
+  dist_km: 68
+- name: Harley-Davidson Brescia
+  url: https://www.harleybrescia.com/motociclette-usate/harley-davidson-usato
+  location: ''
+  dist_km: 69
+- name: Triumph Brescia
+  url: https://www.triumphbrescia.it/moto/usate/triumph
+  location: ''
+  dist_km: 70
+- name: New Motors
+  url: https://www.newmotorslugano.com/auto-in-vendita/
+  location: ''
+  dist_km: 75
+- name: Bike 'N' Roll
+  url: https://www.bikenroll.net/vendi-il-tuo-usato/
+  location: ''
+  dist_km: 99
+- name: Pensini Moto
+  url: https://www.pensinimoto.com/index.php/vendita
+  location: Tirano
+  dist_km: 107
+- name: 58 Rosso Bikers’ Store
+  url: https://58rosso.it/bici-usate/
+  location: ''
+  dist_km: 117
+- name: Moto Service Zanoni
+  url: https://www.motoservicepiaggio.com/gamma-veicoli/
+  location: ''
+  dist_km: 124
+- name: Ducati Verona
+  url: https://ducativerona.com/usato
+  location: ''
+  dist_km: 124
+- name: Triumph Verona
+  url: https://www.triumphverona.it/moto/usate/triumph
+  location: Verona
+  dist_km: 124
+- name: Scootermania
+  url: https://www.scootermaniavr.it/scooter-moto-usate-verona.php
+  location: Verona
+  dist_km: 126
+- name: Max Motor
+  url: https://www.maxmotor.it/offerte-del-mese.html
+  location: Mori
+  dist_km: 130
+- name: Martinelli Moto
+  url: https://www.martinellimoto.com/it-IT/usato/elenco
+  location: Torino
+  dist_km: 138
+- name: Harley-Davidson American Clan Torino
+  url: https://catalanogroup.eu/american-clan/moto-usate-pronta-consegna-a-torino/
+  location: Torino
+  dist_km: 139
+- name: Gilardi Moto
+  url: https://www.gilardimoto.it/kawasaki-usato/
+  location: Torino
+  dist_km: 141
+- name: Motorbike Center
+  url: https://www.motorbikecenter.it/moto-usate
+  location: Torino
+  dist_km: 141
+- name: Harley-Davidson Alba
+  url: https://www.harleydavidsonalba.it/usato/
+  location: Castiglione Falletto
+  dist_km: 142
+- name: Cabutti Motor
+  url: https://www.cabuttimotor.com/usato/
+  location: Nichelino
+  dist_km: 145
+- name: Harley-Davidson Torino
+  url: https://harley-davidson-torino.it/annunci-categoria/moto-usate/
+  location: Torino
+  dist_km: 147
+- name: Punto Moto
+  url: https://www.puntomotopallare.it/vendita-moto-usate.html
+  location: Pallare
+  dist_km: 150
+- name: SuperBike
+  url: https://www.superbikemo.it/lista-veicoli/
+  location: Modena
+  dist_km: 150
+- name: Harley Davidson Trento
+  url: https://www.harleydavidsontrento.it/category/usato-harley/
+  location: Trento
+  dist_km: 152
+- name: Sighel
+  url: https://sighel.it/veicoli-ad-uso-commerciale
+  location: ''
+  dist_km: 152
+- name: Sembenini Moto Trento
+  url: https://www.sembeninimoto.it/moto/nuove-pronta-consegna+usate+km0/
+  location: ''
+  dist_km: 153
+- name: Lucianomoto
+  url: https://www.lucianomoto.com/moto/usato/crossover/ktm/790-adventure/white/42995
+  location: ''
+  dist_km: 154
+- name: Motosalone Tomasi
+  url: https://www.tomasimoto.it/moto-usate
+  location: Trento
+  dist_km: 154
+- name: D'Ambrosi-Piaggio Center
+  url: http://www.piaggiodambrosi.it/usato.html
+  location: Schio
+  dist_km: 156
+- name: Harley-Davidson Vicenza
+  url: https://www.harleydavidsonvicenza.com/tipologia/usato/
+  location: Creazzo
+  dist_km: 164
+- name: Team Cico Snc
+  url: https://www.teamcico.it/index.php?_r=2511&cat=2
+  location: Sarcedo
+  dist_km: 168
+- name: Il Vespaio
+  url: https://www.nelvespaio.net/mercatino-usato/
+  location: Seravezza
+  dist_km: 173
+- name: Fuorigiri Motors
+  url: https://fuorigirimotors.com/moto/qj-motor-lts-125s
+  location: ''
+  dist_km: 182
+- name: Zucchini e Venturi
+  url: https://www.zucchinieventuri.com/servizi-offerti.html
+  location: Bologna
+  dist_km: 187
+- name: cGabrielli Moto SRL
+  url: https://www.gabriellimoto.com/usato/
+  location: Rosà
+  dist_km: 187
+- name: Moto Albertin
+  url: https://www.motoalbertin.it/1/moto_usate_856384.html
+  location: Casalserugo
+  dist_km: 196
+- name: Imperia Moto
+  url: https://imperiamoto.it/moto/?make=usato
+  location: ''
+  dist_km: 200
+- name: QuadTeca
+  url: https://quadteca.it/shop/veicoli-usati/scooter-usati/zontes-350-d/
+  location: ''
+  dist_km: 201
+- name: Casa della moto
+  url: https://www.casadellamotosanremo.it/index.php/moto-usate
+  location: ''
+  dist_km: 202
+- name: Motomania
+  url: https://motomania.pisa.it/vehicle_type/moto-usate/
+  location: ''
+  dist_km: 205
+- name: Gonzo Workshop
+  url: https://www.gonzo-workshop.com/occasions
+  location: ''
+  dist_km: 213
+- name: Motorteam
+  url: https://www.motorteampiaggio.com/usato/
+  location: ''
+  dist_km: 218
+- name: Ferrando motor
+  url: https://www.gruppoferrando.it/ricerca-moto.php?tipo=usato
+  location: Livorno
+  dist_km: 218
+- name: Tiziano Monti assetti moto
+  url: https://www.tizianomonti.it/occasioni-per-mono-e-forcelle/
+  location: Imola
+  dist_km: 218
+- name: Triumph Livorno
+  url: https://www.triumphlivorno.it/moto/usate/triumph
+  location: ''
+  dist_km: 220
+- name: Rebuschi
+  url: https://www.rebuschi.it/shop/
+  location: Carbonera
+  dist_km: 227
+- name: Moto GP Firenze
+  url: https://www.motogpfirenze.it/usato-gallery
+  location: Firenze
+  dist_km: 232
+- name: Anelli e Tondini
+  url: https://www.anellietondini.com/shop
+  location: Firenze
+  dist_km: 235
+- name: Non solo Moto
+  url: https://nsm2004.it/le-nostre-occasioni/
+  location: Ponte di Piave
+  dist_km: 241
+- name: Harley-Davidson Ravenna
+  url: https://harley-davidson.ra.it/moto-usate
+  location: Ravenna
+  dist_km: 247
+- name: Moto boutique
+  url: https://www.motoboutique.com/fr/
+  location: Lausanne
+  dist_km: 247
