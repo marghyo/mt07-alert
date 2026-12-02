@@ -1,0 +1,162 @@
+# =====================================================================
+#  MT-07 ALERT - configurazione
+#  Modifica questo file direttamente da GitHub (icona matita) quando vuoi.
+# =====================================================================
+
+# --- Punto di partenza e raggio ---------------------------------------
+home:
+  name: "Paullo (MI)"
+  lat: 45.4180
+  lon: 9.4002
+  radius_km: 250
+
+# --- Filtri opzionali (null = disattivato) ----------------------------
+filters:
+  max_price: null          # es. 6500
+  min_year: null           # es. 2021
+  max_km: null             # es. 30000
+  # potenza: "tutte" | "solo_a2" (annunci che citano 35 kW / A2 / depotenziata)
+  #                  | "solo_piena" (esclude gli annunci gia' depotenziati)
+  # Nota: ogni MT-07 e' depotenziabile a 35 kW con kit, quindi "tutte" e' consigliato.
+  power: "tutte"
+  # Se un annuncio non indica la distanza/provincia, lo tengo comunque? (consigliato: true)
+  keep_unknown_location: true
+
+# --- Riconoscimento modello e anti-rumore -----------------------------
+# Regex che il TITOLO deve contenere (mt-07, mt07, mt 07, MT-7 ...)
+model_regex: '\bmt[\s\-_./]*0?7(?!\d)'
+
+# Prezzo minimo: sotto questa cifra e' quasi sempre un ricambio/accessorio.
+min_price: 1500
+
+# Parole SEMPRE escluse se presenti nel TITOLO (altri modelli, richieste, noleggi).
+hard_negative_keywords:
+  - tracer
+  - xsr
+  - tenere
+  - "r7"
+  - noleggio
+  - noleggi
+  - cerco
+  - cercasi
+  - compro
+
+# Parole "ricambi/accessori" cercate nel TITOLO.
+# Vengono applicate SOLO se l'annuncio non ha dati da veicolo (anno + km):
+# cosi' "MT-07 2019 con scarico Akrapovic" passa, "Scarico Akrapovic per MT-07" no.
+negative_keywords:
+  # ricambi
+  - scarico
+  - scarichi
+  - terminale
+  - silenziatore
+  - collettore
+  - cupolino
+  - parabrezza
+  - telaietto
+  - portatarga
+  - leva
+  - leve
+  - manubrio
+  - specchietti
+  - specchietto
+  - frecce
+  - faro
+  - fanale
+  - forcella
+  - forcelle
+  - ammortizzatore
+  - cerchio
+  - cerchi
+  - pneumatic
+  - gomme
+  - sella
+  - serbatoio
+  - carena
+  - carene
+  - fianchetti
+  - parafango
+  - pedane
+  - paramotore
+  - tamponi
+  - centralina
+  - ricambi
+  - ricambio
+  - pezzi
+  - smontaggio
+  - radiatore
+  - pinza
+  - pinze
+  - disco
+  - dischi
+  - catena
+  - corona
+  - pignone
+  - manuale
+  - officina
+  - cover
+  - adesivi
+  # accessori / abbigliamento
+  - accessori
+  - borsa
+  - borse
+  - bauletto
+  - valigie
+  - casco
+  - giacca
+  - giubbotto
+  - guanti
+  - stivali
+  - tuta
+  - telo
+  - coprimoto
+  - cavalletto
+
+# --- Notifiche ----------------------------------------------------------
+notify:
+  max_per_run: 20          # tetto di sicurezza contro lo spam
+  price_drop_alerts: true  # avvisa se un annuncio gia' visto abbassa il prezzo
+
+# --- Fonti --------------------------------------------------------------
+sources:
+  subito:
+    enabled: true
+    queries: ["mt-07", "mt07"]
+    per_query: 50          # annunci piu' recenti letti per ogni query
+
+  autoscout24:
+    enabled: true
+    # raggio nativo: zip=20067 & zipr=250 ; ordinati dai piu' recenti
+    url: "https://www.autoscout24.it/lst-moto/yamaha/mt-07?zip=20067&zipr=250&cy=I&sort=age&desc=1&ustate=N%2CU&atype=B"
+    pages: 2
+
+  motoit:
+    enabled: true
+    url: "https://www.moto.it/moto-usate/yamaha/mt-07"
+    # Moto.it non ordina per data: a ogni giro leggo le prime pagine,
+    # e ogni N ore faccio una scansione completa (~32 pagine).
+    pages: 4
+    max_pages: 40
+    full_scan_every_hours: 2
+
+  # Portali minori e siti dei concessionari: parser "generico".
+  # Per ogni pagina trova i link agli annunci MT-07 e ne estrae prezzo/km/anno/foto.
+  #   link_pattern (opzionale): regex che l'URL dell'annuncio deve rispettare
+  #   location   (opzionale): per i concessionari, la citta' (solo informativa)
+  generic:
+    - name: "Dueruote"
+      url: "https://www.dueruote.it/moto-usate/annunci/marca-yamaha/modello-mt-07"
+      link_pattern: '/moto-usate/annuncio/'
+    - name: "inSella"
+      url: "https://annunci.insella.it/moto-usate/yamaha-mt-07"
+      link_pattern: '/moto-usate/.+-\d{4,}$'
+    - name: "Motomercato"
+      url: "https://www.motomercato.it/annunci?q=mt-07"
+      link_pattern: '/\d+-[a-z0-9-]+$'
+
+  # Concessionari: vengono letti soprattutto dal file dealers.yaml
+  # (generato dal workflow "Trova concessionari"). Qui puoi aggiungerne altri a mano.
+  dealers: []
+  #  - name: "Moto Esempio Srl"
+  #    url: "https://www.esempio.it/usato/"
+  #    location: "Lodi (LO)"
