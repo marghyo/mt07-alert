@@ -455,7 +455,29 @@ def _card_image(card, base) -> Optional[str]:
 
 
 def fetch_generic(src: dict, model_re, source_id: str, is_dealer: bool) -> list[Ad]:
-    r = get(src["url"])
+    """Legge src["url"] e, se ci sono page_url (con {n}) e pages, anche le pagine 2..pages.
+    Si ferma alla prima pagina che non porta annunci nuovi o che da' errore."""
+    urls = [src["url"]]
+    if src.get("page_url"):
+        urls += [src["page_url"].format(n=n) for n in range(2, int(src.get("pages", 1)) + 1)]
+    out, seen = [], set()
+    for i, url in enumerate(urls):
+        try:
+            page_ads = _fetch_generic_page(url, src, model_re, source_id, is_dealer)
+        except Exception:
+            if i == 0:
+                raise
+            break
+        new = [a for a in page_ads if a.uid not in seen]
+        if not new:
+            break
+        seen.update(a.uid for a in new)
+        out.extend(new)
+    return out
+
+
+def _fetch_generic_page(url: str, src: dict, model_re, source_id: str, is_dealer: bool) -> list[Ad]:
+    r = get(url)
     base = r.url
     soup = BeautifulSoup(r.text, "html.parser")
     for t in soup(["script", "style", "noscript", "footer", "nav"]):
