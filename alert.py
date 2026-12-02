@@ -620,6 +620,7 @@ class Notifier:
         self.chat = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
         self.ntfy = os.environ.get("NTFY_TOPIC", "").strip()
         self.failed = 0
+        self.sent = 0
         if not dry and not ((self.token and self.chat) or self.ntfy):
             sys.exit("ERRORE: imposta TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID (o NTFY_TOPIC).")
 
@@ -646,7 +647,11 @@ class Notifier:
         if self.token and self.chat:
             ok = ad.image and self._tg("sendPhoto", {"chat_id": self.chat, "photo": ad.image,
                                                      "caption": cap, "parse_mode": "HTML"})
-            if not ok and not self._tg("sendMessage", {"chat_id": self.chat, "text": cap, "parse_mode": "HTML"}):
+            if not ok:
+                ok = self._tg("sendMessage", {"chat_id": self.chat, "text": cap, "parse_mode": "HTML"})
+            if ok:
+                self.sent += 1
+            else:
                 self.failed += 1
         if self.ntfy:
             plain = re.sub(r"<[^>]+>", "", cap).split("\n")
@@ -665,8 +670,10 @@ class Notifier:
             log("\n--- MESSAGGIO ---\n" + msg)
             return
         if self.token and self.chat:
-            if not self._tg("sendMessage", {"chat_id": self.chat, "text": msg, "parse_mode": "HTML",
-                                            "disable_web_page_preview": "true"}):
+            if self._tg("sendMessage", {"chat_id": self.chat, "text": msg, "parse_mode": "HTML",
+                                        "disable_web_page_preview": "true"}):
+                self.sent += 1
+            else:
                 self.failed += 1
         if self.ntfy:
             try:
@@ -847,7 +854,9 @@ def main():
         notifier.text(f"…e altri {len(to_send) - cap} annunci (limite max_per_run). Controlla i portali.")
     if warnings:
         notifier.text("\n".join(warnings))
-    log(f"\nNotifiche da inviare: {min(len(to_send), cap)} | fallite: {notifier.failed} | avvisi: {len(warnings)}")
+    log(f"\nTelegram: {notifier.sent} messaggi inviati, {notifier.failed} falliti"
+        f" | nuovi annunci: {min(len(to_send), cap)} | test: {min(len(samples), max(0, args.samples))}"
+        f" | fonti attivate: {len(seeded_now)} | avvisi: {len(warnings)}")
 
     if notifier.failed:
         # Non salvo lo stato: al prossimo giro gli annunci verranno ri-notificati.
