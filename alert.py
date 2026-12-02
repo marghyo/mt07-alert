@@ -455,9 +455,211 @@ def _card_image(card, base) -> Optional[str]:
 
 
 def fetch_generic(src: dict, model_re, source_id: str, is_dealer: bool) -> list[Ad]:
-    r = get(src["url"])
-    base = r.url
+    """Legge src["url"] e, se ci sono page_url (con {n}) e pages, anche le pagine 2..pages.
+    Si ferma alla prima pagina che non porta annunci nuovi o che da' errore."""
+    urls = [src["url"]]
+    if src.get("page_url"):
+        urls += [src["page_url"].format(n=n) for n in range(2, int(src.get("pages", 1)) + 1)]
+    out, seen = [], set()
+    for i, url in enumerate(urls):
+        try:
+            page_ads = _fetch_generic_page(url, src, model_re, source_id, is_dealer)
+        except Exception:
+            if i == 0:
+                raise
+            break
+        new = [a for a in page_ads if a.uid not in seen]
+        if not new:
+            break
+        seen.update(a.uid for a in new)
+        out.extend(new)
+    return out
+
+
+# --- dati strutturati: per i siti che non mettono link agli annunci nell'HTML ------- #
+# (JSON-LD schema.org, oppure l'elenco veicoli in JSON che la pagina trasforma in schede)
+_FIELDS = {
+    "make": ("make", "marca", "brand", "manufacturer"),
+    "version": ("version", "versione", "allestimento", "trim"),
+    "year": ("anno", "year", "modelYear", "registrationYear", "annoImmatricolazione", "immatricolazione",
+             "firstRegistration", "vehicleModelDate", "productionDate", "modelDate"),
+    "km": ("km", "chilometri", "chilometraggio", "mileage", "kilometers", "mileageFromOdometer"),
+    "price": ("prezzo", "price", "salePrice", "prezzoVendita"),
+    "image": ("immagine", "image", "foto", "img", "thumbnail", "cover", "picture"),
+    "url": ("url", "link", "permalink", "detailUrl", "href"),
+    "id": ("id", "vehicleId", "codice", "sku"),
+}
+_MODEL_KEY_RE = re.compile(r'"(?:model|modello|modelName|model_name)"\s*:\s*"([^"\\]{1,80})"')
+_LD_TYPES = {"Product", "Vehicle", "Motorcycle", "Car", "IndividualProduct"}
+
+
+def _pick(obj: dict, kind: str):
+    for k in _FIELDS[kind]:
+        v = obj.get(k)
+        if v not in (None, "", [], {}):
+            return v
+    return None
+
+
+def _num(v) -> Optional[int]:
+    if isinstance(v, dict):
+        v = v.get("value", v.get("price"))
+    if isinstance(v, bool):
+        return None
+    if isinstance(v, (int, float)):
+        return int(v)
+    if isinstance(v, str):
+        s = v.strip()
+        if re.fullmatch(r"\d+(?:\.\d+)?", s):
+            return int(float(s))
+        d = re.sub(r"\D", "", re.split(r",\d{1,2}\b", s)[0])
+        return int(d) if d else None
+    return None
+
+
+def _year(v) -> Optional[int]:
+    m = re.search(r"\b(19[5-9]\d|20\d\d)\b", str(v)) if v is not None else None
+    return int(m.group(1)) if m else None
+
+
+def _img(v, base) -> Optional[str]:
+    if isinstance(v, list):
+        v = v[0] if v else None
+    if isinstance(v, dict):
+        v = v.get("url") or v.get("contentUrl")
+    return urljoin(base, v) if isinstance(v, str) and v.strip() else None
+
+
+def _vehicle(obj: dict, base: str, name: str = "") -> dict:
+    """Campi utili da un oggetto JSON (inventario o schema.org)."""
+    offers = obj.get("offers")
+    if isinstance(offers, list):
+        offers = offers[0] if offers else None
+    price = _num(_pick(offers, "price")) if isinstance(offers, dict) else None
+    model = obj.get("model") or obj.get("modello") or obj.get("modelName") or ""
+    make = _pick(obj, "make")
+    make = make.get("name", "") if isinstance(make, dict) else make or ""
+    title = name or obj.get("name") or " ".join(str(x) for x in (make, model, _pick(obj, "version") or "") if x)
+    url = _pick(obj, "url")
+    typ = str(obj.get("type") or "").upper()
+    return {
+        "title": str(title).strip(), "url": urljoin(base, url) if isinstance(url, str) else None,
+        "id": str(_pick(obj, "id") or ""), "price": price or _num(_pick(obj, "price")),
+        "year": _year(_pick(obj, "year")) or _year(title), "km": _num(_pick(obj, "km")),
+        "image": _img(_pick(obj, "image"), base),
+        "condition": {"USED": "Usato", "NEW": "Nuovo", "KM0": "Km 0", "KM_0": "Km 0"}.get(typ, ""),
+    }
+
+
+def _jsonld_vehicles(blocks: list[str], base: str, model_re) -> list[dict]:
+    found = []
+
+    def walk(x):
+        if isinstance(x, list):
+            for y in x:
+                walk(y)
+            return
+        if not isinstance(x, dict):
+            return
+        t = x.get("@type")
+        types = set(t if isinstance(t, list) else [t])
+        if "ListItem" in types:
+            item = x.get("item")
+            url = x.get("url") or (item.get("url") if isinstance(item, dict) else item)
+            name = x.get("name") or (item.get("name") if isinstance(item, dict) else "") or ""
+            if isinstance(url, str) and model_re.search(name):
+                v = _vehicle(item if isinstance(item, dict) else {}, base, name)
+                v["url"] = urljoin(base, url)
+                found.append(v)
+        elif types & _LD_TYPES and model_re.search(str(x.get("name", ""))):
+            found.append(_vehicle(x, base))
+        for v in x.values():
+            if isinstance(v, (dict, list)):
+                walk(v)
+
+    for b in blocks:
+        try:
+            walk(json.loads(b))
+        except (ValueError, TypeError):
+            continue
+    return found
+
+
+def _inventory_vehicles(raw: str, base: str, model_re) -> list[dict]:
+    """Oggetti JSON nel sorgente con "model": "MT-07" (es. elenco veicoli che la pagina disegna via JS)."""
+    found, dec = [], json.JSONDecoder()
+    for m in _MODEL_KEY_RE.finditer(raw):
+        if not model_re.search(m.group(1)):
+            continue
+        pos = m.start()
+        for _ in range(8):                      # risalgo fino alla "{" dell'oggetto che contiene la chiave
+            start = raw.rfind("{", 0, pos)
+            if start < 0:
+                break
+            try:
+                obj, end = dec.raw_decode(raw, start)
+            except ValueError:
+                pos = start
+                continue
+            if end > m.start() and isinstance(obj, dict):
+                v = _vehicle(obj, base)
+                if v["price"] or v["km"]:           # scarta liste di modelli/compatibilita' ricambi
+                    found.append(v)
+                break
+            pos = start
+    return found
+
+
+def _detail_info(url: str, model_re) -> dict:
+    """Prezzo/km/anno/foto dalla pagina dell'annuncio (JSON-LD, poi og:title/og:image)."""
+    try:
+        r = get(url)
+    except Exception:
+        return {}
     soup = BeautifulSoup(r.text, "html.parser")
+    blocks = [s.string or s.get_text() for s in soup.find_all("script", type=re.compile(r"ld\+json", re.I))]
+    info = next((v for v in _jsonld_vehicles(blocks, r.url, model_re) if v.get("price") or v.get("km")), {})
+    og = {m.get("property"): m.get("content", "") for m in soup.find_all("meta", property=re.compile("^og:"))}
+    info = dict(info)
+    info["price"] = info.get("price") or first_price(og.get("og:title", ""))
+    info["image"] = info.get("image") or (urljoin(r.url, og["og:image"]) if og.get("og:image") else None)
+    text = soup.get_text(" ", strip=True)
+    info["km"] = info.get("km") or first_km(og.get("og:description", "")) or first_km(text[:4000])
+    return info
+
+
+def _structured_ads(raw, ld_blocks, base, src, model_re, source_id, is_dealer) -> list[Ad]:
+    items = _jsonld_vehicles(ld_blocks, base, model_re) or _inventory_vehicles(raw, base, model_re)
+    out, seen, base_norm = [], set(), norm_url(base)
+    for n, v in enumerate(items):
+        if not v["title"] or not model_re.search(v["title"]):
+            continue
+        detail = v["url"] if v["url"] and norm_url(v["url"]) != base_norm else None
+        if detail and not v["price"] and n < 6:          # mancano i dati: li leggo dalla scheda
+            for k, val in _detail_info(detail, model_re).items():
+                if val and not v.get(k):
+                    v[k] = val
+        uid = norm_url(detail) if detail else f"{base_norm}#{v['id'] or re.sub(r'\W+', '-', v['title'].lower())}"
+        if uid in seen:
+            continue
+        seen.add(uid)
+        loc = src.get("location") or ""
+        out.append(Ad(
+            source=source_id, uid=uid, url=detail or base, title=clean_title(v["title"])[:150],
+            price=v["price"], year=v["year"], km=v["km"], location=loc,
+            dist_km=src.get("dist_km") if src.get("dist_km") is not None else province_dist(find_sigla(loc)),
+            seller=src.get("name", "") if is_dealer else "", image=v["image"], condition=v["condition"],
+            text=v["title"], structured=v["year"] is not None and v["km"] is not None, model_confirmed=True,
+        ))
+    return out
+
+
+def _fetch_generic_page(url: str, src: dict, model_re, source_id: str, is_dealer: bool) -> list[Ad]:
+    r = get(url)
+    base = r.url
+    raw = r.text
+    soup = BeautifulSoup(raw, "html.parser")
+    ld_blocks = [s.string or s.get_text() for s in soup.find_all("script", type=re.compile(r"ld\+json", re.I))]
     for t in soup(["script", "style", "noscript", "footer", "nav"]):
         t.decompose()
     pat = re.compile(src["link_pattern"], re.I) if src.get("link_pattern") else None
@@ -488,7 +690,8 @@ def fetch_generic(src: dict, model_re, source_id: str, is_dealer: bool) -> list[
 
     ads = {k: v for k, v in internal.items() if is_ad(k, v)}
     if not ads:
-        return []
+        # nessun link agli annunci nell'HTML: provo i dati strutturati della pagina
+        return _structured_ads(raw, ld_blocks, base, src, model_re, source_id, is_dealer)
 
     # link "fratelli" = altri annunci (anche di altri modelli) per delimitare le card
     def shape(k):
@@ -620,6 +823,7 @@ class Notifier:
         self.chat = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
         self.ntfy = os.environ.get("NTFY_TOPIC", "").strip()
         self.failed = 0
+        self.sent = 0
         if not dry and not ((self.token and self.chat) or self.ntfy):
             sys.exit("ERRORE: imposta TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID (o NTFY_TOPIC).")
 
@@ -646,7 +850,11 @@ class Notifier:
         if self.token and self.chat:
             ok = ad.image and self._tg("sendPhoto", {"chat_id": self.chat, "photo": ad.image,
                                                      "caption": cap, "parse_mode": "HTML"})
-            if not ok and not self._tg("sendMessage", {"chat_id": self.chat, "text": cap, "parse_mode": "HTML"}):
+            if not ok:
+                ok = self._tg("sendMessage", {"chat_id": self.chat, "text": cap, "parse_mode": "HTML"})
+            if ok:
+                self.sent += 1
+            else:
                 self.failed += 1
         if self.ntfy:
             plain = re.sub(r"<[^>]+>", "", cap).split("\n")
@@ -665,8 +873,10 @@ class Notifier:
             log("\n--- MESSAGGIO ---\n" + msg)
             return
         if self.token and self.chat:
-            if not self._tg("sendMessage", {"chat_id": self.chat, "text": msg, "parse_mode": "HTML",
-                                            "disable_web_page_preview": "true"}):
+            if self._tg("sendMessage", {"chat_id": self.chat, "text": msg, "parse_mode": "HTML",
+                                        "disable_web_page_preview": "true"}):
+                self.sent += 1
+            else:
                 self.failed += 1
         if self.ntfy:
             try:
@@ -707,7 +917,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--samples", type=int, default=int(os.environ.get("SEND_SAMPLES") or 0))
-    ap.add_argument("--only", default="")
+    ap.add_argument("--only", default=os.environ.get("ONLY_SOURCE", "").strip())
     ap.add_argument("--verbose", action="store_true")
     args = ap.parse_args()
 
@@ -847,7 +1057,9 @@ def main():
         notifier.text(f"…e altri {len(to_send) - cap} annunci (limite max_per_run). Controlla i portali.")
     if warnings:
         notifier.text("\n".join(warnings))
-    log(f"\nNotifiche da inviare: {min(len(to_send), cap)} | fallite: {notifier.failed} | avvisi: {len(warnings)}")
+    log(f"\nTelegram: {notifier.sent} messaggi inviati, {notifier.failed} falliti"
+        f" | nuovi annunci: {min(len(to_send), cap)} | test: {min(len(samples), max(0, args.samples))}"
+        f" | fonti attivate: {len(seeded_now)} | avvisi: {len(warnings)}")
 
     if notifier.failed:
         # Non salvo lo stato: al prossimo giro gli annunci verranno ri-notificati.
