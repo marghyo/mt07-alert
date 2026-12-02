@@ -1,0 +1,49 @@
+name: MT-07 alert
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"      # ogni 15 minuti (repo privato: usa "0 * * * *")
+  workflow_dispatch:
+    inputs:
+      samples:
+        description: "Invia N annunci di esempio per testare il bot (0 = no)"
+        default: "0"
+
+permissions:
+  contents: write                # serve per salvare seen.json nel repo
+
+concurrency:
+  group: mt07-alert
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Controlla annunci
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          SEND_SAMPLES: ${{ github.event.inputs.samples || '0' }}
+        run: python alert.py
+
+      - name: Salva stato (seen.json)
+        run: |
+          git config user.name  "mt07-bot"
+          git config user.email "mt07-bot@users.noreply.github.com"
+          git add seen.json
+          if git diff --cached --quiet; then echo "Nessuna modifica"; exit 0; fi
+          git commit -m "aggiorna seen.json [skip ci]"
+          git pull --rebase --autostash || true
+          git push
