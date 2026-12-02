@@ -51,7 +51,9 @@ Gira su **GitHub Actions** (gratis, niente server, niente PC acceso).
 Il progetto include già, generati il 01/12/2026 da OpenStreetMap:
 - `concessionari.csv` → 723 negozi/concessionari moto in Italia entro 250 km (GitHub lo mostra come tabella),
   con colonna `note` che spiega i casi particolari;
-- `dealers.yaml` → 98 pagine "Usato / Occasioni / Pronta consegna" **monitorate automaticamente**.
+- `dealers.yaml` → 96 pagine "Usato / Occasioni / Pronta consegna" **monitorate automaticamente**
+  (anche i siti che caricano gli annunci via JavaScript, se hanno dati strutturati JSON/JSON-LD).
+  Fa eccezione chi blocca i server di GitHub (es. Zanuso, Cloudflare): vedi la nota nel file.
 
 1. Apri `dealers.yaml` (icona matita) e **cancella le righe sbagliate** (pagine che non sono un elenco moto).
 2. Per rigenerare la lista in futuro: **Actions → Trova concessionari → Run workflow**
