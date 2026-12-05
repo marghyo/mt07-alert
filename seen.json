@@ -1592,30 +1592,36 @@
 "health": {
 "dealer:Moto & Sport": {
 "err": "ConnectionError su https://www.motoesport.it/ritiro-moto-e-scooter-usati-milano.htm",
-"fails": 1,
+"fails": 2,
 "warned": false
 },
 "dealer:Moto Albertin": {
 "err": "HTTP 404 su https://www.motoalbertin.it/1/moto_usate_856384.html",
-"fails": 4,
+"fails": 5,
 "warned": false
 },
 "dealer:Moto GP Firenze": {
 "fails": 0,
 "warned": false
 },
+"dealer:Pogliani": {
+"err": "ReadTimeout su https://pogliani.com/usato",
+"fails": 1,
+"warned": false
+},
 "dealer:Sighel": {
-"fails": 0,
+"err": "ConnectTimeout su https://sighel.it/veicoli-ad-uso-commerciale",
+"fails": 1,
 "warned": false
 },
 "dealer:Zanuso": {
 "err": "HTTP 403 su https://www.zanuso.com/usato/",
-"fails": 4,
+"fails": 5,
 "warned": false
 }
 },
 "meta": {
-"motoit_full": "2026-12-05T01:21+00:00"
+"motoit_full": "2026-12-05T09:20+00:00"
 },
 "seeded": [
 "subito",
@@ -1747,7 +1753,7 @@
 "p": 5800
 },
 "autoscout24:215fe56a-3533-4ddc-9303-bef8125b293b": {
-"d": "2026-12-04",
+"d": "2026-12-05",
 "p": 5390
 },
 "autoscout24:2c601287-e859-4a64-bfe8-ae99d3338ebc": {
@@ -4337,6 +4343,14 @@
 "subito:670779047": {
 "d": "2026-12-05",
 "p": 5499
+},
+"subito:670817009": {
+"d": "2026-12-05",
+"p": 6490
+},
+"subito:670817027": {
+"d": "2026-12-05",
+"p": 2890
 }
 }
 }
