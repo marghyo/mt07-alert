@@ -40,6 +40,10 @@
 "d": "2026-12-16",
 "k": "motoit:9988588"
 },
+"2014|30|102": {
+"d": "2026-12-16",
+"k": "motoit:10194073"
+},
 "2014|30|84": {
 "d": "2026-12-15",
 "k": "subito:671203078"
@@ -61,7 +65,7 @@
 "k": "motoit:10152363"
 },
 "2014|34|55": {
-"d": "2026-12-03",
+"d": "2026-12-16",
 "k": "subito:666132906"
 },
 "2014|35|106": {
@@ -964,6 +968,10 @@
 "d": "2026-12-10",
 "k": "subito:671311813"
 },
+"2021|60|28": {
+"d": "2026-12-16",
+"k": "subito:672119987"
+},
 "2021|60|33": {
 "d": "2026-12-16",
 "k": "autoscout24:6fbc26f3-025f-4b45-b069-24662bd74745"
@@ -1004,6 +1012,10 @@
 "d": "2026-12-05",
 "k": "subito:665791030"
 },
+"2021|70|48": {
+"d": "2026-12-16",
+"k": "subito:672119563"
+},
 "2021|73|39": {
 "d": "2026-12-06",
 "k": "autoscout24:9f5af6eb-85fd-41a9-8367-9b75f93a8655"
@@ -1043,6 +1055,10 @@
 "2022|50|74": {
 "d": "2026-12-07",
 "k": "motoit:10170623"
+},
+"2022|50|88": {
+"d": "2026-12-16",
+"k": "subito:672119956"
 },
 "2022|53|40": {
 "d": "2026-12-16",
@@ -1375,6 +1391,10 @@
 "2023|63|16": {
 "d": "2026-12-15",
 "k": "motoit:10137789"
+},
+"2023|63|25": {
+"d": "2026-12-16",
+"k": "subito:672079160"
 },
 "2023|63|8": {
 "d": "2026-12-16",
@@ -1764,6 +1784,10 @@
 "d": "2026-12-16",
 "k": "motoit:9863342"
 },
+"2024|69|11": {
+"d": "2026-12-16",
+"k": "generic:Dueruote:https://dueruote.it/moto-usate/annuncio/yamaha-mt-07-86369"
+},
 "2024|69|14": {
 "d": "2026-12-16",
 "k": "motoit:10047911"
@@ -1859,6 +1883,10 @@
 "2025|60|28": {
 "d": "2026-12-16",
 "k": "subito:652237510"
+},
+"2025|60|60": {
+"d": "2026-12-16",
+"k": "subito:672090295"
 },
 "2025|62|4": {
 "d": "2026-12-08",
@@ -2263,13 +2291,12 @@
 "warned": false
 },
 "dealer:Moto & Sport": {
-"err": "ConnectionError su https://www.motoesport.it/ritiro-moto-e-scooter-usati-milano.htm",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Moto Albertin": {
 "err": "HTTP 404 su https://www.motoalbertin.it/1/moto_usate_856384.html",
-"fails": 27,
+"fails": 28,
 "warned": false
 },
 "dealer:Moto GP Firenze": {
@@ -2286,22 +2313,22 @@
 },
 "dealer:Sighel": {
 "err": "ConnectTimeout su https://sighel.it/veicoli-ad-uso-commerciale",
-"fails": 1,
+"fails": 2,
 "warned": false
 },
 "dealer:Zanuso": {
 "err": "HTTP 403 su https://www.zanuso.com/usato/",
-"fails": 27,
+"fails": 28,
 "warned": false
 },
 "generic:Motomercato": {
 "err": "0 annunci trovati (layout cambiato?)",
-"fails": 1,
+"fails": 2,
 "warned": false
 }
 },
 "meta": {
-"motoit_full": "2026-12-16T14:40+00:00"
+"motoit_full": "2026-12-16T22:20+00:00"
 },
 "seeded": [
 "subito",
@@ -2508,6 +2535,10 @@
 "d": "2026-12-14",
 "p": 7000
 },
+"autoscout24:631d13ed-74bc-4d27-a6b5-c1e5823622a9": {
+"d": "2026-12-16",
+"p": 5300
+},
 "autoscout24:686d70c2-8506-47a6-a674-9a111afa16bb": {
 "d": "2026-12-16",
 "p": 6490
@@ -2543,6 +2574,10 @@
 "autoscout24:7ee1ee12-7182-4369-8485-03756c98abad": {
 "d": "2026-12-11",
 "p": 5990
+},
+"autoscout24:8226ee31-b085-4665-ae82-8af9c0af8982": {
+"d": "2026-12-16",
+"p": 4499
 },
 "autoscout24:8694cd46-ecad-46ab-928a-a4fd7b3b293e": {
 "d": "2026-12-06",
@@ -2663,6 +2698,10 @@
 "dealer:Cavamotor Racing:https://cavamotor.it/occasioni/349/mt07-my2023": {
 "d": "2026-12-16",
 "p": 6000
+},
+"generic:Dueruote:https://dueruote.it/moto-usate/annuncio/yamaha-mt-07-86369": {
+"d": "2026-12-16",
+"p": 6890
 },
 "generic:Dueruote:https://dueruote.it/moto-usate/annuncio/yamaha-mt-07-abs-100054": {
 "d": "2026-12-16",
@@ -2809,7 +2848,7 @@
 "p": 5990
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-35kw-usata-fossalta-di-portogruaro-957245": {
-"d": "2026-12-11",
+"d": "2026-12-16",
 "p": 7999
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-35kw-usata-salerno-923401": {
@@ -2825,7 +2864,7 @@
 "p": 7800
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-35kw-y-amt-2025-usata-firenze-838543": {
-"d": "2026-12-13",
+"d": "2026-12-16",
 "p": 7999
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-abs-062015-usata-962999": {
@@ -2884,6 +2923,10 @@
 "d": "2026-12-16",
 "p": 7199
 },
+"generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-abs-usata-forli-940899": {
+"d": "2026-12-16",
+"p": 6690
+},
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-abs-usata-genova-934921": {
 "d": "2026-12-16",
 "p": 7450
@@ -2895,6 +2938,10 @@
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-abs-usata-milano-925533": {
 "d": "2026-12-16",
 "p": 5000
+},
+"generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-abs-usata-milano-945569": {
+"d": "2026-12-16",
+"p": 6100
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-abs-usata-rovigo-909403": {
 "d": "2026-12-16",
@@ -2948,6 +2995,10 @@
 "d": "2026-12-16",
 "p": 5450
 },
+"generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-tutto-incluso-anche-passaggio-mini-rate-usata-roma-966033": {
+"d": "2026-12-16",
+"p": 5450
+},
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-tutto-incluso-anche-passaggio-mini-rate-usata-roma-966811": {
 "d": "2026-12-16",
 "p": 5450
@@ -2965,7 +3016,7 @@
 "p": 8599
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-y-amt-35kw-usata-bassano-bresciano-939775": {
-"d": "2026-12-13",
+"d": "2026-12-16",
 "p": 7650
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-y-amt-35kw-usata-bassano-bresciano-955021": {
@@ -2989,12 +3040,16 @@
 "p": 7400
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-y-amt-usata-carpi-828193": {
-"d": "2026-12-11",
+"d": "2026-12-16",
 "p": 6900
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-y-amt-usata-catania-964465": {
 "d": "2026-12-13",
 "p": 7790
+},
+"generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-y-amt-usata-forli-930047": {
+"d": "2026-12-16",
+"p": 7990
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-y-amt-usata-imperia-957183": {
 "d": "2026-12-16",
@@ -3019,6 +3074,10 @@
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-y-amt-usata-roma-956779": {
 "d": "2026-12-13",
 "p": 7690
+},
+"generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-y-amt-usata-rosa-900861": {
+"d": "2026-12-16",
+"p": 7190
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-y-amt-usata-rosa-923927": {
 "d": "2026-12-16",
@@ -4784,6 +4843,26 @@
 "d": "2026-12-16",
 "p": 3900
 },
+"motoit:10194073": {
+"d": "2026-12-16",
+"p": 3000
+},
+"motoit:10194084": {
+"d": "2026-12-16",
+"p": 4499
+},
+"motoit:10194085": {
+"d": "2026-12-16",
+"p": 4499
+},
+"motoit:10194086": {
+"d": "2026-12-16",
+"p": 4499
+},
+"motoit:10194087": {
+"d": "2026-12-16",
+"p": 4499
+},
 "motoit:9340846": {
 "d": "2026-12-16",
 "p": 6500
@@ -5297,8 +5376,8 @@
 "p": 10990
 },
 "subito:666132906": {
-"d": "2026-12-03",
-"p": 3450
+"d": "2026-12-16",
+"p": 3350
 },
 "subito:666147702": {
 "d": "2026-12-08",
@@ -6566,7 +6645,31 @@
 },
 "subito:672072755": {
 "d": "2026-12-16",
-"p": 5900
+"p": 5500
+},
+"subito:672079160": {
+"d": "2026-12-16",
+"p": 6300
+},
+"subito:672090295": {
+"d": "2026-12-16",
+"p": 6000
+},
+"subito:672119563": {
+"d": "2026-12-16",
+"p": 6990
+},
+"subito:672119565": {
+"d": "2026-12-16",
+"p": 6990
+},
+"subito:672119956": {
+"d": "2026-12-16",
+"p": 4990
+},
+"subito:672119987": {
+"d": "2026-12-16",
+"p": 6000
 }
 }
 }
