@@ -1428,6 +1428,10 @@
 "d": "2026-12-17",
 "k": "motoit:10136275"
 },
+"2023|64|14": {
+"d": "2026-12-17",
+"k": "subito:672326769"
+},
 "2023|64|18": {
 "d": "2026-12-17",
 "k": "subito:671408895"
@@ -2347,8 +2351,7 @@
 "warned": false
 },
 "dealer:Cirw Line": {
-"err": "HTTP 503 su https://www.cirwonline.com/offerta.aspx",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Ducati Monza": {
@@ -2405,7 +2408,7 @@
 },
 "dealer:Moto Albertin": {
 "err": "HTTP 404 su https://www.motoalbertin.it/1/moto_usate_856384.html",
-"fails": 32,
+"fails": 33,
 "warned": false
 },
 "dealer:Moto GP Firenze": {
@@ -2450,7 +2453,7 @@
 },
 "dealer:Sighel": {
 "err": "ConnectTimeout su https://sighel.it/veicoli-ad-uso-commerciale",
-"fails": 1,
+"fails": 2,
 "warned": false
 },
 "dealer:Triumph Bergamo": {
@@ -2479,17 +2482,17 @@
 },
 "dealer:Zanuso": {
 "err": "HTTP 403 su https://www.zanuso.com/usato/",
-"fails": 32,
+"fails": 33,
 "warned": false
 },
 "generic:Motomercato": {
 "err": "0 annunci trovati (layout cambiato?)",
-"fails": 6,
+"fails": 7,
 "warned": false
 }
 },
 "meta": {
-"motoit_full": "2026-12-17T19:52+00:00"
+"motoit_full": "2026-12-17T23:14+00:00"
 },
 "seeded": [
 "subito",
@@ -5201,7 +5204,7 @@
 "p": 7999
 },
 "subito:637973394": {
-"d": "2026-12-11",
+"d": "2026-12-17",
 "p": 7990
 },
 "subito:637973419": {
@@ -5645,7 +5648,7 @@
 "p": 6200
 },
 "subito:666559720": {
-"d": "2026-12-11",
+"d": "2026-12-17",
 "p": 6600
 },
 "subito:666953328": {
@@ -6505,8 +6508,8 @@
 "p": 8800
 },
 "subito:671575258": {
-"d": "2026-12-12",
-"p": 4900
+"d": "2026-12-17",
+"p": 4000
 },
 "subito:671589886": {
 "d": "2026-12-12",
@@ -6951,6 +6954,10 @@
 "subito:672268164": {
 "d": "2026-12-17",
 "p": 4000
+},
+"subito:672326769": {
+"d": "2026-12-17",
+"p": 6400
 }
 }
 }
