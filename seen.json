@@ -305,7 +305,7 @@
 "k": "subito:671252533"
 },
 "2016|41|48": {
-"d": "2026-12-13",
+"d": "2026-12-19",
 "k": "subito:668124530"
 },
 "2016|41|57": {
@@ -777,7 +777,7 @@
 "k": "subito:670849979"
 },
 "2019|80|58": {
-"d": "2026-12-18",
+"d": "2026-12-19",
 "k": "subito:669126179"
 },
 "2019|84|50": {
@@ -1281,7 +1281,7 @@
 "k": "subito:671339073"
 },
 "2022|75|71": {
-"d": "2026-12-14",
+"d": "2026-12-19",
 "k": "subito:603296978"
 },
 "2022|78|9": {
@@ -1484,6 +1484,10 @@
 "d": "2026-12-17",
 "k": "autoscout24:1aacbeec-114c-4311-b1b5-c6ce466141c7"
 },
+"2023|64|40": {
+"d": "2026-12-19",
+"k": "subito:672493003"
+},
 "2023|65|104": {
 "d": "2026-12-19",
 "k": "subito:672228250"
@@ -1523,6 +1527,10 @@
 "2023|65|50": {
 "d": "2026-12-19",
 "k": "motoit:10138566"
+},
+"2023|65|60": {
+"d": "2026-12-19",
+"k": "subito:672484283"
 },
 "2023|66|16": {
 "d": "2026-12-19",
@@ -1624,6 +1632,10 @@
 "d": "2026-12-19",
 "k": "motoit:10141029"
 },
+"2024|57|20": {
+"d": "2026-12-19",
+"k": "subito:672468309"
+},
 "2024|58|22": {
 "d": "2026-12-10",
 "k": "subito:670676875"
@@ -1679,6 +1691,10 @@
 "2024|60|30": {
 "d": "2026-12-06",
 "k": "autoscout24:a5c8224e-ef2a-4976-8f86-df0b05b53041"
+},
+"2024|60|31": {
+"d": "2026-12-19",
+"k": "autoscout24:cef95058-c40c-44bd-9e2c-adc492f23440"
 },
 "2024|60|36": {
 "d": "2026-12-19",
@@ -2080,6 +2096,10 @@
 "d": "2026-12-19",
 "k": "subito:671507913"
 },
+"2025|68|25": {
+"d": "2026-12-19",
+"k": "subito:672487100"
+},
 "2025|68|7": {
 "d": "2026-12-19",
 "k": "motoit:10066761"
@@ -2379,23 +2399,19 @@
 },
 "health": {
 "dealer:58 Rosso Bikers’ Store": {
-"err": "HTTP 403 su https://58rosso.it/bici-usate/",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Agostini Mandello": {
-"err": "HTTP 403 su https://agostinimandello.com/promozioni-concessionaria-moto-guzzi-aprilia/",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Beppe Moto": {
-"err": "HTTP 403 su https://beppemoto.it/category/vetrina-usato/",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Bike 'N' Roll": {
-"err": "ConnectTimeout su https://www.bikenroll.net/vendi-il-tuo-usato/",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Bontempi Moto": {
@@ -2403,8 +2419,7 @@
 "warned": false
 },
 "dealer:Cavamotor Racing": {
-"err": "HTTP 403 su https://cavamotor.it/occasioni-moto-nuove-usate-ktm-beta-torino-biella",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Cirw Line": {
@@ -2412,18 +2427,15 @@
 "warned": false
 },
 "dealer:Ducati Monza": {
-"err": "ConnectTimeout su https://ducatimonza.it/promozioni_scrambler/",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Ferrando Motor Pisa": {
-"err": "HTTP 403 su https://www.gruppoferrando.it/it/seconda-ruota/2/usato/3830/r-1200-st-",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Ferrando motor": {
-"err": "HTTP 403 su https://www.gruppoferrando.it/ricerca-moto.php?tipo=usato",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:G. Moto": {
@@ -2431,33 +2443,27 @@
 "warned": false
 },
 "dealer:Galvanone Moto": {
-"err": "HTTP 403 su https://www.motogalvanone.it/moto-usate-2/",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Harley-Davidson Gate32 Milano": {
-"err": "HTTP 403 su https://www.hd-gate32milano.com/usato-harley-davidson-milano/",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Harley-Davidson Ravenna": {
-"err": "ConnectionError su https://harley-davidson.ra.it/moto-usate",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Harley-Davidson Torino": {
-"err": "HTTP 403 su https://harley-davidson-torino.it/annunci-categoria/moto-usate/",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Harley-Davidson Vicenza": {
-"err": "HTTP 403 su https://www.harleydavidsonvicenza.com/tipologia/usato/",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Imperia Moto": {
-"err": "HTTP 403 su https://imperiamoto.it/moto/?make=usato",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Le Motò": {
@@ -2465,18 +2471,15 @@
 "warned": false
 },
 "dealer:Lucianomoto": {
-"err": "ConnectTimeout su https://www.lucianomoto.com/moto/usato/crossover/ktm/790-adventure/white/42995",
-"fails": 2,
+"fails": 0,
 "warned": false
 },
 "dealer:Meca Motor S.r.l.": {
-"err": "HTTP 403 su https://www.mecamotor.it/acquista-una-moto-usata/",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:MosoStar": {
-"err": "HTTP 403 su https://www.motostar.it/promozioni-e-offerte/",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Moto & Sport": {
@@ -2484,8 +2487,8 @@
 "warned": false
 },
 "dealer:Moto Albertin": {
-"err": "HTTP 403 su https://www.motoalbertin.it/1/moto_usate_856384.html",
-"fails": 39,
+"err": "HTTP 404 su https://www.motoalbertin.it/1/moto_usate_856384.html",
+"fails": 40,
 "warned": false
 },
 "dealer:Moto GP Firenze": {
@@ -2493,23 +2496,19 @@
 "warned": false
 },
 "dealer:Motorbike Center": {
-"err": "HTTP 403 su https://www.motorbikecenter.it/moto-usate",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Nortech Moto": {
-"err": "ConnectionError su https://nortechmoto.it/?page_id=169",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Northern Growl Garage": {
-"err": "SSLError su https://www.northerngrowlgarage.com/harley-davidson-usate/",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Piazza Cicli": {
-"err": "ConnectTimeout su http://www.piazzino.it/?page_id=16",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Pogliani": {
@@ -2517,23 +2516,19 @@
 "warned": false
 },
 "dealer:QuadTeca": {
-"err": "HTTP 403 su https://quadteca.it/shop/veicoli-usati/scooter-usati/zontes-350-d/",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Radicimoto": {
-"err": "HTTP 403 su http://www.radicimoto.it/usato.html",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Ricci Moto": {
-"err": "HTTP 403 su https://riccimoto.it/proposte-moto?condition=moto-usate",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Royal Enfield": {
-"err": "HTTP 202 su https://www.royalenfieldmilano.it/",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Sembenini Moto Trento": {
@@ -2541,52 +2536,46 @@
 "warned": false
 },
 "dealer:Sighel": {
-"fails": 0,
+"err": "ConnectTimeout su https://sighel.it/veicoli-ad-uso-commerciale",
+"fails": 1,
 "warned": false
 },
 "dealer:Team Cico Snc": {
-"err": "ConnectTimeout su https://www.teamcico.it/index.php?_r=2511&cat=2",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Triumph Bergamo": {
-"err": "ConnectTimeout su https://www.triumphbergamo.it/moto/usate/triumph",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Triumph Brescia": {
-"err": "ConnectTimeout su https://www.triumphbrescia.it/moto/usate/triumph",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Triumph Livorno": {
-"err": "ConnectTimeout su https://www.triumphlivorno.it/moto/usate/triumph",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Triumph Verona": {
-"err": "ConnectTimeout su https://www.triumphverona.it/moto/usate/triumph",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:V-Motors": {
-"err": "HTTP 403 su https://vmotors.it/site/usato",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Valter Moto": {
-"err": "HTTP 403 su https://valtermotogroup.com/usato-e-km-zero/",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Zanuso": {
 "err": "HTTP 403 su https://www.zanuso.com/usato/",
-"fails": 39,
+"fails": 40,
 "warned": false
 },
 "generic:Motomercato": {
 "err": "0 annunci trovati (layout cambiato?)",
-"fails": 13,
+"fails": 14,
 "warned": true
 },
 "subito": {
@@ -2595,7 +2584,7 @@
 }
 },
 "meta": {
-"motoit_full": "2026-12-19T07:49+00:00"
+"motoit_full": "2026-12-19T13:41+00:00"
 },
 "seeded": [
 "subito",
@@ -2754,6 +2743,10 @@
 "d": "2026-12-16",
 "p": 4499
 },
+"autoscout24:334def36-43fd-4c64-bba1-e7cb59f54fbb": {
+"d": "2026-12-19",
+"p": 7290
+},
 "autoscout24:365f982d-2930-4454-9e3f-dd55028463aa": {
 "d": "2026-12-19",
 "p": 4700
@@ -2793,6 +2786,10 @@
 "autoscout24:575fcfbb-c71d-4757-bf38-930d44776c29": {
 "d": "2026-12-19",
 "p": 5000
+},
+"autoscout24:5cff0aeb-f06d-4e80-b9ea-18be6060747b": {
+"d": "2026-12-19",
+"p": 7290
 },
 "autoscout24:5e18fe08-c8ed-41bf-b40b-5cb565d0949c": {
 "d": "2026-12-19",
@@ -2917,6 +2914,10 @@
 "autoscout24:cd09e7a0-4232-4b65-9989-62a33d311012": {
 "d": "2026-12-19",
 "p": 6500
+},
+"autoscout24:cef95058-c40c-44bd-9e2c-adc492f23440": {
+"d": "2026-12-19",
+"p": 6000
 },
 "autoscout24:d180a9e8-a8c6-4ffd-91b8-11f19ae01784": {
 "d": "2026-12-19",
@@ -5254,6 +5255,18 @@
 "d": "2026-12-19",
 "p": 5450
 },
+"motoit:10196211": {
+"d": "2026-12-19",
+"p": 6000
+},
+"motoit:10196213": {
+"d": "2026-12-19",
+"p": 6000
+},
+"motoit:10196216": {
+"d": "2026-12-19",
+"p": 6000
+},
 "motoit:9340846": {
 "d": "2026-12-19",
 "p": 6500
@@ -5359,7 +5372,7 @@
 "p": 7990
 },
 "subito:603296978": {
-"d": "2026-12-14",
+"d": "2026-12-19",
 "p": 7500
 },
 "subito:629966139": {
@@ -5391,7 +5404,7 @@
 "p": 7990
 },
 "subito:637973419": {
-"d": "2026-12-13",
+"d": "2026-12-19",
 "p": 7999
 },
 "subito:637973471": {
@@ -5483,7 +5496,7 @@
 "p": 7390
 },
 "subito:658542169": {
-"d": "2026-12-11",
+"d": "2026-12-19",
 "p": 7500
 },
 "subito:660203546": {
@@ -5603,7 +5616,7 @@
 "p": 7900
 },
 "subito:664899888": {
-"d": "2026-12-14",
+"d": "2026-12-19",
 "p": 6090
 },
 "subito:665089024": {
@@ -5843,7 +5856,7 @@
 "p": 6000
 },
 "subito:666953391": {
-"d": "2026-12-14",
+"d": "2026-12-19",
 "p": 7800
 },
 "subito:666953394": {
@@ -5855,7 +5868,7 @@
 "p": 7600
 },
 "subito:666953547": {
-"d": "2026-12-12",
+"d": "2026-12-19",
 "p": 5400
 },
 "subito:666982188": {
@@ -5915,7 +5928,7 @@
 "p": 7599
 },
 "subito:668124530": {
-"d": "2026-12-13",
+"d": "2026-12-19",
 "p": 4090
 },
 "subito:668193795": {
@@ -5947,7 +5960,7 @@
 "p": 5000
 },
 "subito:669126179": {
-"d": "2026-12-18",
+"d": "2026-12-19",
 "p": 7990
 },
 "subito:669126804": {
@@ -6011,7 +6024,7 @@
 "p": 450
 },
 "subito:670311147": {
-"d": "2026-12-14",
+"d": "2026-12-19",
 "p": 3890
 },
 "subito:670318528": {
@@ -6455,8 +6468,8 @@
 "p": 5200
 },
 "subito:671264516": {
-"d": "2026-12-17",
-"p": 7750
+"d": "2026-12-19",
+"p": 7700
 },
 "subito:671267313": {
 "d": "2026-12-10",
@@ -6663,7 +6676,7 @@
 "p": 3600
 },
 "subito:671507913": {
-"d": "2026-12-12",
+"d": "2026-12-19",
 "p": 6750
 },
 "subito:671513347": {
@@ -6951,7 +6964,7 @@
 "p": 4500
 },
 "subito:671936161": {
-"d": "2026-12-16",
+"d": "2026-12-19",
 "p": 7199
 },
 "subito:671937281": {
@@ -7269,6 +7282,26 @@
 "subito:672451543": {
 "d": "2026-12-19",
 "p": 6490
+},
+"subito:672468309": {
+"d": "2026-12-19",
+"p": 5700
+},
+"subito:672471467": {
+"d": "2026-12-19",
+"p": 6590
+},
+"subito:672484283": {
+"d": "2026-12-19",
+"p": 6500
+},
+"subito:672487100": {
+"d": "2026-12-19",
+"p": 6800
+},
+"subito:672493003": {
+"d": "2026-12-19",
+"p": 6400
 }
 }
 }
