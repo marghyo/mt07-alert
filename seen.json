@@ -2478,13 +2478,17 @@
 "fails": 0,
 "warned": false
 },
+"dealer:KTM Farioli": {
+"err": "ConnectTimeout su https://ktmfarioli.com/shop/67/selle?filters[availability][available]=1",
+"fails": 1,
+"warned": false
+},
 "dealer:Le Motò": {
 "fails": 0,
 "warned": false
 },
 "dealer:Lucianomoto": {
-"err": "HTTP 503 su https://www.lucianomoto.com/moto/usato/crossover/ktm/790-adventure/white/42995",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Meca Motor S.r.l.": {
@@ -2507,13 +2511,17 @@
 "fails": 0,
 "warned": false
 },
+"dealer:Motor Champion s.n.c.": {
+"err": "HTTP 503 su https://www.motorchampion.com/veicoli-usati/",
+"fails": 1,
+"warned": false
+},
 "dealer:Motorbike Center": {
 "fails": 0,
 "warned": false
 },
 "dealer:Nortech Moto": {
-"err": "ConnectionError su https://nortechmoto.it/?page_id=169",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Northern Growl Garage": {
@@ -2557,23 +2565,19 @@
 "warned": false
 },
 "dealer:Triumph Bergamo": {
-"err": "ConnectTimeout su https://www.triumphbergamo.it/moto/usate/triumph",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Triumph Brescia": {
-"err": "ConnectTimeout su https://www.triumphbrescia.it/moto/usate/triumph",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Triumph Livorno": {
-"err": "ConnectTimeout su https://www.triumphlivorno.it/moto/usate/triumph",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Triumph Verona": {
-"err": "ConnectTimeout su https://www.triumphverona.it/moto/usate/triumph",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:V-Motors": {
@@ -2586,12 +2590,12 @@
 },
 "dealer:Zanuso": {
 "err": "HTTP 403 su https://www.zanuso.com/usato/",
-"fails": 44,
+"fails": 45,
 "warned": false
 },
 "generic:Motomercato": {
 "err": "0 annunci trovati (layout cambiato?)",
-"fails": 18,
+"fails": 19,
 "warned": true
 },
 "subito": {
@@ -2600,7 +2604,7 @@
 }
 },
 "meta": {
-"motoit_full": "2026-12-20T02:10+00:00"
+"motoit_full": "2026-12-20T07:59+00:00"
 },
 "seeded": [
 "subito",
@@ -7387,6 +7391,10 @@
 "subito:672522855": {
 "d": "2026-12-20",
 "p": 1990
+},
+"subito:672538778": {
+"d": "2026-12-20",
+"p": 5700
 },
 "subito:672541242": {
 "d": "2026-12-20",
