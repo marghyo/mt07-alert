@@ -192,6 +192,10 @@
 "d": "2026-12-19",
 "k": "subito:672406938"
 },
+"2015|37|72": {
+"d": "2026-12-23",
+"k": "motoit:10198583"
+},
 "2015|37|86": {
 "d": "2026-12-21",
 "k": "motoit:10115126"
@@ -1249,7 +1253,7 @@
 "k": "motoit:10155065"
 },
 "2022|58|11": {
-"d": "2026-12-19",
+"d": "2026-12-23",
 "k": "generic:inSella:https://annunci.insella.it/moto-usate/cf-moto-800-mt-touring-usata-gioia-tauro-839433"
 },
 "2022|58|40": {
@@ -1889,7 +1893,7 @@
 "k": "autoscout24:e83a6461-8861-47c9-bc58-d102d512cd51"
 },
 "2024|65|13": {
-"d": "2026-12-14",
+"d": "2026-12-23",
 "k": "subito:671196332"
 },
 "2024|65|17": {
@@ -2643,8 +2647,7 @@
 "warned": false
 },
 "dealer:Moto & Sport": {
-"err": "ConnectionError su https://www.motoesport.it/ritiro-moto-e-scooter-usati-milano.htm",
-"fails": 2,
+"fails": 0,
 "warned": false
 },
 "dealer:Moto Albertin": {
@@ -2664,8 +2667,7 @@
 "warned": false
 },
 "dealer:Nortech Moto": {
-"err": "ConnectionError su https://nortechmoto.it/?page_id=169",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Northern Growl Garage": {
@@ -2701,8 +2703,7 @@
 "warned": false
 },
 "dealer:Sighel": {
-"err": "ConnectTimeout su https://sighel.it/veicoli-ad-uso-commerciale",
-"fails": 4,
+"fails": 0,
 "warned": false
 },
 "dealer:Somaschini moto": {
@@ -2739,12 +2740,12 @@
 },
 "dealer:Zanuso": {
 "err": "HTTP 403 su https://www.zanuso.com/usato/",
-"fails": 58,
+"fails": 59,
 "warned": true
 },
 "generic:Motomercato": {
 "err": "0 annunci trovati (layout cambiato?)",
-"fails": 32,
+"fails": 33,
 "warned": true
 },
 "subito": {
@@ -2753,7 +2754,7 @@
 }
 },
 "meta": {
-"motoit_full": "2026-12-23T16:46+00:00"
+"motoit_full": "2026-12-23T21:41+00:00"
 },
 "seeded": [
 "subito",
@@ -3310,7 +3311,7 @@
 "p": 4500
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/cf-moto-800-mt-touring-usata-gioia-tauro-839433": {
-"d": "2026-12-19",
+"d": "2026-12-23",
 "p": 5800
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-2022-usata-firenze-917875": {
@@ -3334,7 +3335,7 @@
 "p": 6500
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-35kw-usata-albignasego-951125": {
-"d": "2026-12-22",
+"d": "2026-12-23",
 "p": 4990
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-35kw-usata-altavilla-vicentina-957233": {
@@ -3357,6 +3358,10 @@
 "d": "2026-12-19",
 "p": 7300
 },
+"generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-35kw-usata-carrara-969063": {
+"d": "2026-12-23",
+"p": 4900
+},
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-35kw-usata-cirie-923913": {
 "d": "2026-12-23",
 "p": 6090
@@ -3370,7 +3375,7 @@
 "p": 7999
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-35kw-usata-salerno-923401": {
-"d": "2026-12-19",
+"d": "2026-12-23",
 "p": 7900
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-35kw-usata-sondrio-942619": {
@@ -3382,7 +3387,7 @@
 "p": 7800
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-35kw-y-amt-2025-usata-firenze-838543": {
-"d": "2026-12-20",
+"d": "2026-12-23",
 "p": 7999
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-abs-062015-usata-962999": {
@@ -3578,15 +3583,19 @@
 "p": 8599
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-y-amt-35kw-usata-bassano-bresciano-939775": {
-"d": "2026-12-17",
+"d": "2026-12-23",
 "p": 7650
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-y-amt-35kw-usata-bassano-bresciano-955021": {
 "d": "2026-12-23",
 "p": 7750
 },
+"generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-y-amt-35kw-usata-genova-883123": {
+"d": "2026-12-23",
+"p": 7900
+},
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-y-amt-35kw-usata-palermo-954633": {
-"d": "2026-12-20",
+"d": "2026-12-23",
 "p": 8800
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-y-amt-usata-alessandria-929451": {
@@ -5568,6 +5577,10 @@
 "motoit:10198288": {
 "d": "2026-12-23",
 "p": 6690
+},
+"motoit:10198583": {
+"d": "2026-12-23",
+"p": 3700
 },
 "motoit:9340846": {
 "d": "2026-12-23",
@@ -7820,6 +7833,10 @@
 "subito:672889923": {
 "d": "2026-12-23",
 "p": 7800
+},
+"subito:672905335": {
+"d": "2026-12-23",
+"p": 6490
 }
 }
 }
