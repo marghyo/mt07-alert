@@ -164,6 +164,10 @@
 "d": "2026-12-13",
 "k": "subito:664806889"
 },
+"2014|43|68": {
+"d": "2026-12-24",
+"k": "subito:673028142"
+},
 "2014|45|44": {
 "d": "2026-12-10",
 "k": "subito:664543927"
@@ -524,6 +528,10 @@
 "d": "2026-12-24",
 "k": "autoscout24:f461bfcf-4958-4566-999e-2817ccda679b"
 },
+"2017|51|55": {
+"d": "2026-12-24",
+"k": "subito:673027964"
+},
 "2017|52|26": {
 "d": "2026-12-24",
 "k": "motoit:10128348"
@@ -597,7 +605,7 @@
 "k": "subito:671864269"
 },
 "2018|45|86": {
-"d": "2026-12-22",
+"d": "2026-12-24",
 "k": "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-y-amt-35kw-usata-albenga-957665"
 },
 "2018|45|96": {
@@ -2405,7 +2413,7 @@
 "k": "motoit:10164108"
 },
 "2025|73|7": {
-"d": "2026-12-19",
+"d": "2026-12-24",
 "k": "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-35kw-usata-bussolengo-930217"
 },
 "2025|73|9": {
@@ -2588,21 +2596,22 @@
 "health": {
 "dealer:58 Rosso Bikers’ Store": {
 "err": "HTTP 403 su https://58rosso.it/bici-usate/",
-"fails": 1,
+"fails": 2,
 "warned": false
 },
 "dealer:Agostini Mandello": {
 "err": "HTTP 403 su https://agostinimandello.com/promozioni-concessionaria-moto-guzzi-aprilia/",
-"fails": 1,
+"fails": 2,
 "warned": false
 },
 "dealer:Beppe Moto": {
 "err": "HTTP 403 su https://beppemoto.it/category/vetrina-usato/",
-"fails": 1,
+"fails": 2,
 "warned": false
 },
 "dealer:Bike 'N' Roll": {
-"fails": 0,
+"err": "ConnectTimeout su https://www.bikenroll.net/vendi-il-tuo-usato/",
+"fails": 1,
 "warned": false
 },
 "dealer:Boano Moto": {
@@ -2615,7 +2624,7 @@
 },
 "dealer:Cavamotor Racing": {
 "err": "HTTP 403 su https://cavamotor.it/occasioni-moto-nuove-usate-ktm-beta-torino-biella",
-"fails": 1,
+"fails": 2,
 "warned": false
 },
 "dealer:Cirw Line": {
@@ -2623,17 +2632,18 @@
 "warned": false
 },
 "dealer:Ducati Monza": {
-"fails": 0,
+"err": "ConnectTimeout su https://ducatimonza.it/promozioni_scrambler/",
+"fails": 1,
 "warned": false
 },
 "dealer:Ferrando Motor Pisa": {
 "err": "HTTP 403 su https://www.gruppoferrando.it/it/seconda-ruota/2/usato/3830/r-1200-st-",
-"fails": 1,
+"fails": 2,
 "warned": false
 },
 "dealer:Ferrando motor": {
 "err": "HTTP 403 su https://www.gruppoferrando.it/ricerca-moto.php?tipo=usato",
-"fails": 1,
+"fails": 2,
 "warned": false
 },
 "dealer:G. Moto": {
@@ -2642,31 +2652,32 @@
 },
 "dealer:Galvanone Moto": {
 "err": "HTTP 403 su https://www.motogalvanone.it/moto-usate-2/",
-"fails": 1,
+"fails": 2,
 "warned": false
 },
 "dealer:Harley-Davidson Gate32 Milano": {
 "err": "HTTP 403 su https://www.hd-gate32milano.com/usato-harley-davidson-milano/",
-"fails": 1,
+"fails": 2,
 "warned": false
 },
 "dealer:Harley-Davidson Ravenna": {
-"fails": 0,
+"err": "ConnectionError su https://harley-davidson.ra.it/moto-usate",
+"fails": 1,
 "warned": false
 },
 "dealer:Harley-Davidson Torino": {
 "err": "HTTP 403 su https://harley-davidson-torino.it/annunci-categoria/moto-usate/",
-"fails": 1,
+"fails": 2,
 "warned": false
 },
 "dealer:Harley-Davidson Vicenza": {
 "err": "HTTP 403 su https://www.harleydavidsonvicenza.com/tipologia/usato/",
-"fails": 1,
+"fails": 2,
 "warned": false
 },
 "dealer:Imperia Moto": {
 "err": "HTTP 403 su https://imperiamoto.it/moto/?make=usato",
-"fails": 1,
+"fails": 2,
 "warned": false
 },
 "dealer:KTM Farioli": {
@@ -2678,17 +2689,18 @@
 "warned": false
 },
 "dealer:Lucianomoto": {
-"fails": 0,
+"err": "ConnectTimeout su https://www.lucianomoto.com/moto/usato/crossover/ktm/790-adventure/white/42995",
+"fails": 1,
 "warned": false
 },
 "dealer:Meca Motor S.r.l.": {
 "err": "HTTP 403 su https://www.mecamotor.it/acquista-una-moto-usata/",
-"fails": 1,
+"fails": 2,
 "warned": false
 },
 "dealer:MosoStar": {
 "err": "HTTP 403 su https://www.motostar.it/promozioni-e-offerte/",
-"fails": 1,
+"fails": 2,
 "warned": false
 },
 "dealer:Moto & Sport": {
@@ -2697,7 +2709,7 @@
 },
 "dealer:Moto Albertin": {
 "err": "HTTP 403 su https://www.motoalbertin.it/1/moto_usate_856384.html",
-"fails": 1,
+"fails": 2,
 "warned": false
 },
 "dealer:Moto GP Firenze": {
@@ -2710,7 +2722,7 @@
 },
 "dealer:Motorbike Center": {
 "err": "HTTP 403 su https://www.motorbikecenter.it/moto-usate",
-"fails": 1,
+"fails": 2,
 "warned": false
 },
 "dealer:Nortech Moto": {
@@ -2719,11 +2731,12 @@
 },
 "dealer:Northern Growl Garage": {
 "err": "SSLError su https://www.northerngrowlgarage.com/harley-davidson-usate/",
-"fails": 1,
+"fails": 2,
 "warned": false
 },
 "dealer:Piazza Cicli": {
-"fails": 0,
+"err": "ConnectTimeout su http://www.piazzino.it/?page_id=16",
+"fails": 1,
 "warned": false
 },
 "dealer:Pogliani": {
@@ -2732,17 +2745,17 @@
 },
 "dealer:QuadTeca": {
 "err": "HTTP 403 su https://quadteca.it/shop/veicoli-usati/scooter-usati/zontes-350-d/",
-"fails": 1,
+"fails": 2,
 "warned": false
 },
 "dealer:Radicimoto": {
 "err": "HTTP 403 su http://www.radicimoto.it/usato.html",
-"fails": 1,
+"fails": 2,
 "warned": false
 },
 "dealer:Ricci Moto": {
 "err": "HTTP 403 su https://riccimoto.it/proposte-moto?condition=moto-usate",
-"fails": 1,
+"fails": 2,
 "warned": false
 },
 "dealer:Royal Enfield": {
@@ -2762,7 +2775,8 @@
 "warned": false
 },
 "dealer:Team Cico Snc": {
-"fails": 0,
+"err": "ConnectTimeout su https://www.teamcico.it/index.php?_r=2511&cat=2",
+"fails": 1,
 "warned": false
 },
 "dealer:Triumph Bergamo": {
@@ -2783,22 +2797,22 @@
 },
 "dealer:V-Motors": {
 "err": "HTTP 403 su https://vmotors.it/site/usato",
-"fails": 1,
+"fails": 2,
 "warned": false
 },
 "dealer:Valter Moto": {
 "err": "HTTP 403 su https://valtermotogroup.com/usato-e-km-zero/",
-"fails": 1,
+"fails": 2,
 "warned": false
 },
 "dealer:Zanuso": {
 "err": "HTTP 403 su https://www.zanuso.com/usato/",
-"fails": 62,
+"fails": 63,
 "warned": true
 },
 "generic:Motomercato": {
 "err": "0 annunci trovati (layout cambiato?)",
-"fails": 36,
+"fails": 37,
 "warned": true
 },
 "subito": {
@@ -2807,7 +2821,7 @@
 }
 },
 "meta": {
-"motoit_full": "2026-12-24T15:28+00:00"
+"motoit_full": "2026-12-24T20:46+00:00"
 },
 "seeded": [
 "subito",
@@ -3380,7 +3394,7 @@
 "p": 7100
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-35-kw-y-amt-2025-usata-firenze-838537": {
-"d": "2026-12-17",
+"d": "2026-12-24",
 "p": 7999
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-35kw-usata-acireale-967539": {
@@ -3408,7 +3422,7 @@
 "p": 6490
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-35kw-usata-bussolengo-930217": {
-"d": "2026-12-19",
+"d": "2026-12-24",
 "p": 7300
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-35kw-usata-carrara-969063": {
@@ -3416,7 +3430,7 @@
 "p": 4900
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-35kw-usata-cirie-923913": {
-"d": "2026-12-23",
+"d": "2026-12-24",
 "p": 6090
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-35kw-usata-fornace-zarattini-941729": {
@@ -3424,7 +3438,7 @@
 "p": 5990
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-35kw-usata-fossalta-di-portogruaro-957245": {
-"d": "2026-12-22",
+"d": "2026-12-24",
 "p": 7999
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-35kw-usata-salerno-923401": {
@@ -3500,7 +3514,7 @@
 "p": 7500
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-abs-usata-carrara-954491": {
-"d": "2026-12-20",
+"d": "2026-12-24",
 "p": 6700
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-abs-usata-casalmorano-953645": {
@@ -3532,12 +3546,16 @@
 "p": 6590
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-abs-usata-milano-925533": {
-"d": "2026-12-23",
+"d": "2026-12-24",
 "p": 5000
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-abs-usata-milano-945569": {
 "d": "2026-12-17",
 "p": 6100
+},
+"generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-abs-usata-rende-961659": {
+"d": "2026-12-24",
+"p": 3890
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-abs-usata-rovigo-909403": {
 "d": "2026-12-18",
@@ -3628,7 +3646,7 @@
 "p": 6900
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-y-amt-35kw-usata-albenga-957665": {
-"d": "2026-12-22",
+"d": "2026-12-24",
 "p": 4500
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-y-amt-35kw-usata-alghero-916065": {
@@ -3651,12 +3669,16 @@
 "d": "2026-12-24",
 "p": 8800
 },
+"generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-y-amt-usata-albignasego-968181": {
+"d": "2026-12-24",
+"p": 7290
+},
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-y-amt-usata-alessandria-929451": {
 "d": "2026-12-10",
 "p": 7500
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-y-amt-usata-alessandria-959527": {
-"d": "2026-12-23",
+"d": "2026-12-24",
 "p": 7290
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-y-amt-usata-asti-936749": {
@@ -3712,7 +3734,7 @@
 "p": 7690
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-y-amt-usata-rosa-900861": {
-"d": "2026-12-17",
+"d": "2026-12-24",
 "p": 7190
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-y-amt-usata-rosa-923927": {
@@ -5760,7 +5782,7 @@
 "p": 4750
 },
 "subito:637973361": {
-"d": "2026-12-18",
+"d": "2026-12-24",
 "p": 8599
 },
 "subito:637973372": {
@@ -7545,7 +7567,7 @@
 },
 "subito:672228250": {
 "d": "2026-12-24",
-"p": 6500
+"p": 6400
 },
 "subito:672259077": {
 "d": "2026-12-18",
@@ -7954,6 +7976,18 @@
 "subito:673010981": {
 "d": "2026-12-24",
 "p": 3500
+},
+"subito:673024613": {
+"d": "2026-12-24",
+"p": 4900
+},
+"subito:673027964": {
+"d": "2026-12-24",
+"p": 5100
+},
+"subito:673028142": {
+"d": "2026-12-24",
+"p": 4300
 }
 }
 }
