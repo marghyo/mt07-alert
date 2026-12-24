@@ -2664,7 +2664,7 @@
 },
 "dealer:Moto & Sport": {
 "err": "ConnectionError su https://www.motoesport.it/ritiro-moto-e-scooter-usati-milano.htm",
-"fails": 1,
+"fails": 2,
 "warned": false
 },
 "dealer:Moto Albertin": {
@@ -2721,7 +2721,7 @@
 },
 "dealer:Sighel": {
 "err": "ConnectTimeout su https://sighel.it/veicoli-ad-uso-commerciale",
-"fails": 1,
+"fails": 2,
 "warned": false
 },
 "dealer:Somaschini moto": {
@@ -2758,12 +2758,12 @@
 },
 "dealer:Zanuso": {
 "err": "HTTP 403 su https://www.zanuso.com/usato/",
-"fails": 60,
+"fails": 61,
 "warned": true
 },
 "generic:Motomercato": {
 "err": "0 annunci trovati (layout cambiato?)",
-"fails": 34,
+"fails": 35,
 "warned": true
 },
 "subito": {
@@ -2772,7 +2772,7 @@
 }
 },
 "meta": {
-"motoit_full": "2026-12-24T01:54+00:00"
+"motoit_full": "2026-12-24T07:59+00:00"
 },
 "seeded": [
 "subito",
@@ -7875,6 +7875,26 @@
 "subito:672919638": {
 "d": "2026-12-24",
 "p": 3990
+},
+"subito:672926679": {
+"d": "2026-12-24",
+"p": 3420
+},
+"subito:672954686": {
+"d": "2026-12-24",
+"p": 6490
+},
+"subito:672958506": {
+"d": "2026-12-24",
+"p": 6000
+},
+"subito:672959312": {
+"d": "2026-12-24",
+"p": 6000
+},
+"subito:672960472": {
+"d": "2026-12-24",
+"p": 6000
 }
 }
 }
