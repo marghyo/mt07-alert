@@ -168,6 +168,10 @@
 "d": "2026-12-26",
 "k": "subito:673028142"
 },
+"2014|44|46": {
+"d": "2026-12-26",
+"k": "subito:673112208"
+},
 "2014|45|44": {
 "d": "2026-12-10",
 "k": "subito:664543927"
@@ -1413,7 +1417,7 @@
 "k": "subito:671339073"
 },
 "2022|75|71": {
-"d": "2026-12-20",
+"d": "2026-12-26",
 "k": "subito:603296978"
 },
 "2022|78|9": {
@@ -2651,7 +2655,8 @@
 "warned": false
 },
 "dealer:G. Moto": {
-"fails": 0,
+"err": "ConnectionError su https://www.gmoto.it/moto-usate/",
+"fails": 1,
 "warned": false
 },
 "dealer:Galvanone Moto": {
@@ -2755,7 +2760,8 @@
 "warned": false
 },
 "dealer:Sighel": {
-"fails": 0,
+"err": "ConnectTimeout su https://sighel.it/veicoli-ad-uso-commerciale",
+"fails": 1,
 "warned": false
 },
 "dealer:Somaschini moto": {
@@ -2792,16 +2798,17 @@
 },
 "dealer:Zanuso": {
 "err": "HTTP 403 su https://www.zanuso.com/usato/",
-"fails": 69,
+"fails": 70,
 "warned": true
 },
 "dealer:cGabrielli Moto SRL": {
-"fails": 0,
+"err": "ConnectionError su https://www.gabriellimoto.com/usato/",
+"fails": 1,
 "warned": false
 },
 "generic:Motomercato": {
 "err": "0 annunci trovati (layout cambiato?)",
-"fails": 43,
+"fails": 44,
 "warned": true
 },
 "subito": {
@@ -2810,7 +2817,7 @@
 }
 },
 "meta": {
-"motoit_full": "2026-12-26T06:20+00:00"
+"motoit_full": "2026-12-26T13:31+00:00"
 },
 "seeded": [
 "subito",
@@ -2998,6 +3005,10 @@
 "d": "2026-12-26",
 "p": 3500
 },
+"autoscout24:432855b5-2032-40aa-8f51-f7ad8b8fd2ef": {
+"d": "2026-12-26",
+"p": 4400
+},
 "autoscout24:4a6d9381-46f5-4201-9246-71a511b58f48": {
 "d": "2026-12-26",
 "p": 4800
@@ -3153,6 +3164,10 @@
 "autoscout24:bd35485c-40e3-4dab-99f6-e1d24823a15d": {
 "d": "2026-12-03",
 "p": 3900
+},
+"autoscout24:c8d02a5d-8e2c-4737-aafe-48c0e6292ec4": {
+"d": "2026-12-26",
+"p": 5300
 },
 "autoscout24:c951eea5-fedf-4407-8297-fa6f59596fcc": {
 "d": "2026-12-26",
@@ -5759,11 +5774,11 @@
 "p": 7999
 },
 "subito:592495617": {
-"d": "2026-12-22",
+"d": "2026-12-26",
 "p": 7990
 },
 "subito:603296978": {
-"d": "2026-12-20",
+"d": "2026-12-26",
 "p": 7500
 },
 "subito:629966139": {
@@ -6127,7 +6142,7 @@
 "p": 6790
 },
 "subito:665611937": {
-"d": "2026-12-23",
+"d": "2026-12-26",
 "p": 6500
 },
 "subito:665685413": {
@@ -6359,7 +6374,7 @@
 "p": 4300
 },
 "subito:668848305": {
-"d": "2026-12-23",
+"d": "2026-12-26",
 "p": 7700
 },
 "subito:669001616": {
@@ -6447,7 +6462,7 @@
 "p": 450
 },
 "subito:670311147": {
-"d": "2026-12-20",
+"d": "2026-12-26",
 "p": 3890
 },
 "subito:670318528": {
@@ -7911,7 +7926,7 @@
 "p": 5990
 },
 "subito:672889024": {
-"d": "2026-12-25",
+"d": "2026-12-26",
 "p": 6200
 },
 "subito:672889923": {
@@ -8009,6 +8024,10 @@
 "subito:673105409": {
 "d": "2026-12-26",
 "p": 6490
+},
+"subito:673112208": {
+"d": "2026-12-26",
+"p": 4400
 }
 }
 }
