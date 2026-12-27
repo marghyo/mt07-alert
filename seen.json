@@ -2723,8 +2723,7 @@
 "warned": false
 },
 "dealer:KTM Farioli": {
-"err": "ConnectTimeout su https://ktmfarioli.com/shop/67/selle?filters[availability][available]=1",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Le Motò": {
@@ -2837,7 +2836,7 @@
 },
 "dealer:Zanuso": {
 "err": "HTTP 403 su https://www.zanuso.com/usato/",
-"fails": 76,
+"fails": 77,
 "warned": true
 },
 "dealer:cGabrielli Moto SRL": {
@@ -2846,7 +2845,7 @@
 },
 "generic:Motomercato": {
 "err": "0 annunci trovati (layout cambiato?)",
-"fails": 50,
+"fails": 51,
 "warned": true
 },
 "subito": {
@@ -2855,7 +2854,7 @@
 }
 },
 "meta": {
-"motoit_full": "2026-12-27T19:17+00:00"
+"motoit_full": "2026-12-27T23:02+00:00"
 },
 "seeded": [
 "subito",
@@ -8118,6 +8117,10 @@
 "subito:673231122": {
 "d": "2026-12-27",
 "p": 6000
+},
+"subito:673244984": {
+"d": "2026-12-27",
+"p": 7200
 }
 }
 }
