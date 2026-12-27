@@ -876,6 +876,10 @@
 "d": "2026-12-06",
 "k": "subito:670849979"
 },
+"2019|60|36": {
+"d": "2026-12-27",
+"k": "subito:673199765"
+},
 "2019|80|58": {
 "d": "2026-12-27",
 "k": "subito:669126179"
@@ -2261,7 +2265,7 @@
 "k": "motoit:10163161"
 },
 "2025|68|10": {
-"d": "2026-12-26",
+"d": "2026-12-27",
 "k": "subito:653772185"
 },
 "2025|68|11": {
@@ -2675,7 +2679,8 @@
 "warned": false
 },
 "dealer:G. Moto": {
-"fails": 0,
+"err": "ConnectionError su https://www.gmoto.it/moto-usate/",
+"fails": 1,
 "warned": false
 },
 "dealer:Galvanone Moto": {
@@ -2703,8 +2708,7 @@
 "warned": false
 },
 "dealer:KTM Farioli": {
-"err": "ConnectTimeout su https://ktmfarioli.com/shop/67/selle?filters[availability][available]=1",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Le Motò": {
@@ -2724,7 +2728,8 @@
 "warned": false
 },
 "dealer:Moto & Sport": {
-"fails": 0,
+"err": "ConnectionError su https://www.motoesport.it/ritiro-moto-e-scooter-usati-milano.htm",
+"fails": 1,
 "warned": false
 },
 "dealer:Moto Albertin": {
@@ -2780,7 +2785,8 @@
 "warned": false
 },
 "dealer:Sighel": {
-"fails": 0,
+"err": "ConnectTimeout su https://sighel.it/veicoli-ad-uso-commerciale",
+"fails": 1,
 "warned": false
 },
 "dealer:Somaschini moto": {
@@ -2817,7 +2823,7 @@
 },
 "dealer:Zanuso": {
 "err": "HTTP 403 su https://www.zanuso.com/usato/",
-"fails": 74,
+"fails": 75,
 "warned": true
 },
 "dealer:cGabrielli Moto SRL": {
@@ -2826,7 +2832,7 @@
 },
 "generic:Motomercato": {
 "err": "0 annunci trovati (layout cambiato?)",
-"fails": 48,
+"fails": 49,
 "warned": true
 },
 "subito": {
@@ -2835,7 +2841,7 @@
 }
 },
 "meta": {
-"motoit_full": "2026-12-27T07:34+00:00"
+"motoit_full": "2026-12-27T14:47+00:00"
 },
 "seeded": [
 "subito",
@@ -5896,7 +5902,7 @@
 "p": 5799
 },
 "subito:653772185": {
-"d": "2026-12-18",
+"d": "2026-12-27",
 "p": 6800
 },
 "subito:653899261": {
@@ -6148,7 +6154,7 @@
 "p": 7490
 },
 "subito:665529098": {
-"d": "2026-12-25",
+"d": "2026-12-27",
 "p": 3500
 },
 "subito:665537022": {
@@ -6676,7 +6682,7 @@
 "p": 5290
 },
 "subito:670763741": {
-"d": "2026-12-22",
+"d": "2026-12-27",
 "p": 6800
 },
 "subito:670764308": {
@@ -7948,7 +7954,7 @@
 "p": 6700
 },
 "subito:672873930": {
-"d": "2026-12-25",
+"d": "2026-12-27",
 "p": 5990
 },
 "subito:672889024": {
@@ -8070,6 +8076,10 @@
 "subito:673173820": {
 "d": "2026-12-27",
 "p": 6200
+},
+"subito:673199765": {
+"d": "2026-12-27",
+"p": 6000
 }
 }
 }
