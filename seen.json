@@ -2408,6 +2408,10 @@
 "d": "2026-12-27",
 "k": "motoit:9986937"
 },
+"2025|72|16": {
+"d": "2026-12-27",
+"k": "autoscout24:eea97f42-a504-4771-8a29-96031ca2151e"
+},
 "2025|72|19": {
 "d": "2026-12-27",
 "k": "motoit:10138404"
@@ -2699,7 +2703,8 @@
 "warned": false
 },
 "dealer:KTM Farioli": {
-"fails": 0,
+"err": "ConnectTimeout su https://ktmfarioli.com/shop/67/selle?filters[availability][available]=1",
+"fails": 1,
 "warned": false
 },
 "dealer:Le Motò": {
@@ -2775,8 +2780,7 @@
 "warned": false
 },
 "dealer:Sighel": {
-"err": "ConnectTimeout su https://sighel.it/veicoli-ad-uso-commerciale",
-"fails": 4,
+"fails": 0,
 "warned": false
 },
 "dealer:Somaschini moto": {
@@ -2813,7 +2817,7 @@
 },
 "dealer:Zanuso": {
 "err": "HTTP 403 su https://www.zanuso.com/usato/",
-"fails": 73,
+"fails": 74,
 "warned": true
 },
 "dealer:cGabrielli Moto SRL": {
@@ -2822,7 +2826,7 @@
 },
 "generic:Motomercato": {
 "err": "0 annunci trovati (layout cambiato?)",
-"fails": 47,
+"fails": 48,
 "warned": true
 },
 "subito": {
@@ -2831,7 +2835,7 @@
 }
 },
 "meta": {
-"motoit_full": "2026-12-27T01:28+00:00"
+"motoit_full": "2026-12-27T07:34+00:00"
 },
 "seeded": [
 "subito",
@@ -3254,6 +3258,10 @@
 "autoscout24:eb6e2aa3-75b7-4653-8fc5-61246c865f6c": {
 "d": "2026-12-14",
 "p": 4600
+},
+"autoscout24:eea97f42-a504-4771-8a29-96031ca2151e": {
+"d": "2026-12-27",
+"p": 7200
 },
 "autoscout24:f23fc72f-7027-4067-904a-ed1f6c38b1d0": {
 "d": "2026-12-27",
