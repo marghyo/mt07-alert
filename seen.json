@@ -52,6 +52,10 @@
 "d": "2026-12-28",
 "k": "subito:672706917"
 },
+"2012|20|79": {
+"d": "2026-12-28",
+"k": "subito:673343341"
+},
 "2012|40|96": {
 "d": "2026-12-28",
 "k": "subito:672919638"
@@ -580,6 +584,10 @@
 "d": "2026-12-24",
 "k": "subito:672717850"
 },
+"2017|65|19": {
+"d": "2026-12-28",
+"k": "subito:673302968"
+},
 "2018|26|48": {
 "d": "2026-12-16",
 "k": "subito:671914269"
@@ -613,7 +621,7 @@
 "k": "motoit:10165995"
 },
 "2018|43|88": {
-"d": "2026-12-24",
+"d": "2026-12-28",
 "k": "subito:669218154"
 },
 "2018|45|30": {
@@ -748,6 +756,10 @@
 "d": "2026-12-25",
 "k": "subito:659482235"
 },
+"2019|35|90": {
+"d": "2026-12-28",
+"k": "subito:673282349"
+},
 "2019|40|82": {
 "d": "2026-12-28",
 "k": "motoit:10179343"
@@ -811,6 +823,10 @@
 "2019|50|70": {
 "d": "2026-12-23",
 "k": "subito:672656231"
+},
+"2019|50|82": {
+"d": "2026-12-28",
+"k": "subito:673323556"
 },
 "2019|52|24": {
 "d": "2026-12-22",
@@ -956,6 +972,10 @@
 "d": "2026-12-07",
 "k": "subito:670951141"
 },
+"2020|50|22": {
+"d": "2026-12-28",
+"k": "subito:673306197"
+},
 "2020|50|32": {
 "d": "2026-12-05",
 "k": "subito:670602175"
@@ -1055,6 +1075,10 @@
 "2021|50|35": {
 "d": "2026-12-11",
 "k": "autoscout24:1a862bd1-2a2f-409d-95a5-c4d4720844b0"
+},
+"2021|50|58": {
+"d": "2026-12-28",
+"k": "subito:673343101"
 },
 "2021|50|60": {
 "d": "2026-12-05",
@@ -1317,7 +1341,7 @@
 "k": "subito:672918203"
 },
 "2022|58|11": {
-"d": "2026-12-26",
+"d": "2026-12-28",
 "k": "generic:inSella:https://annunci.insella.it/moto-usate/cf-moto-800-mt-touring-usata-gioia-tauro-839433"
 },
 "2022|58|16": {
@@ -1740,9 +1764,17 @@
 "d": "2026-12-10",
 "k": "subito:671402225"
 },
+"2023|70|14": {
+"d": "2026-12-28",
+"k": "subito:673305599"
+},
 "2023|70|20": {
 "d": "2026-12-18",
 "k": "subito:672218972"
+},
+"2023|70|3": {
+"d": "2026-12-28",
+"k": "subito:673356322"
 },
 "2023|71|13": {
 "d": "2026-12-10",
@@ -1807,6 +1839,10 @@
 "2024|52|58": {
 "d": "2026-12-28",
 "k": "motoit:10175752"
+},
+"2024|53|20": {
+"d": "2026-12-28",
+"k": "subito:673348864"
 },
 "2024|55|14": {
 "d": "2026-12-27",
@@ -2377,7 +2413,7 @@
 "k": "motoit:9856410"
 },
 "2025|69|8": {
-"d": "2026-12-24",
+"d": "2026-12-28",
 "k": "subito:671946343"
 },
 "2025|69|9": {
@@ -2719,8 +2755,7 @@
 "warned": false
 },
 "dealer:Harley-Davidson Gate32 Milano": {
-"err": "ConnectionError su https://www.hd-gate32milano.com/usato-harley-davidson-milano/",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Harley-Davidson Ravenna": {
@@ -2817,7 +2852,7 @@
 },
 "dealer:Sighel": {
 "err": "ConnectTimeout su https://sighel.it/veicoli-ad-uso-commerciale",
-"fails": 1,
+"fails": 2,
 "warned": false
 },
 "dealer:Somaschini moto": {
@@ -2854,7 +2889,7 @@
 },
 "dealer:Zanuso": {
 "err": "HTTP 403 su https://www.zanuso.com/usato/",
-"fails": 79,
+"fails": 80,
 "warned": true
 },
 "dealer:cGabrielli Moto SRL": {
@@ -2863,7 +2898,7 @@
 },
 "generic:Motomercato": {
 "err": "0 annunci trovati (layout cambiato?)",
-"fails": 53,
+"fails": 54,
 "warned": true
 },
 "subito": {
@@ -2872,7 +2907,7 @@
 }
 },
 "meta": {
-"motoit_full": "2026-12-28T10:33+00:00"
+"motoit_full": "2026-12-28T21:07+00:00"
 },
 "seeded": [
 "subito",
@@ -3261,7 +3296,7 @@
 "p": 6490
 },
 "autoscout24:d78493c9-0272-42c4-a579-47d88130ee18": {
-"d": "2026-12-27",
+"d": "2026-12-28",
 "p": 6600
 },
 "autoscout24:da702c3e-4ba1-4aa7-952d-377eb5a3cea1": {
@@ -3445,7 +3480,7 @@
 "p": 4500
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/cf-moto-800-mt-touring-usata-gioia-tauro-839433": {
-"d": "2026-12-26",
+"d": "2026-12-28",
 "p": 5800
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-2022-usata-firenze-917875": {
@@ -3493,7 +3528,7 @@
 "p": 7300
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-35kw-usata-carrara-969063": {
-"d": "2026-12-25",
+"d": "2026-12-28",
 "p": 4900
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-35kw-usata-cirie-923913": {
@@ -3505,7 +3540,7 @@
 "p": 5990
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-35kw-usata-fossalta-di-portogruaro-957245": {
-"d": "2026-12-27",
+"d": "2026-12-28",
 "p": 7999
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-35kw-usata-salerno-923401": {
@@ -3521,7 +3556,7 @@
 "p": 7800
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-35kw-y-amt-2025-usata-firenze-838543": {
-"d": "2026-12-25",
+"d": "2026-12-28",
 "p": 7999
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-abs-062015-usata-962999": {
@@ -3545,7 +3580,7 @@
 "p": 6490
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-abs-35kw-usata-salerno-965079": {
-"d": "2026-12-27",
+"d": "2026-12-28",
 "p": 5900
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-abs-usata-albignasego-959455": {
@@ -3589,7 +3624,7 @@
 "p": 5700
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-abs-usata-corigliano-rossano-944923": {
-"d": "2026-12-27",
+"d": "2026-12-28",
 "p": 7199
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-abs-usata-forli-940899": {
@@ -3609,7 +3644,7 @@
 "p": 4880
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-abs-usata-lucca-967913": {
-"d": "2026-12-26",
+"d": "2026-12-28",
 "p": 6590
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-abs-usata-milano-925533": {
@@ -3619,6 +3654,10 @@
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-abs-usata-milano-945569": {
 "d": "2026-12-28",
 "p": 6100
+},
+"generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-abs-usata-rende-957223": {
+"d": "2026-12-28",
+"p": 5990
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-abs-usata-rende-961659": {
 "d": "2026-12-26",
@@ -3653,7 +3692,7 @@
 "p": 4900
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-mt-07-my25-usata-saronno-961127": {
-"d": "2026-12-27",
+"d": "2026-12-28",
 "p": 7200
 },
 "generic:inSella:https://annunci.insella.it/moto-usate/yamaha-mt-07-mt-07-my25-usata-saronno-969073": {
@@ -5752,6 +5791,10 @@
 "d": "2026-12-28",
 "p": 5500
 },
+"motoit:10199908": {
+"d": "2026-12-28",
+"p": 4990
+},
 "motoit:9340846": {
 "d": "2026-12-28",
 "p": 6500
@@ -6077,7 +6120,7 @@
 "p": 5990
 },
 "subito:663923405": {
-"d": "2026-12-24",
+"d": "2026-12-28",
 "p": 6390
 },
 "subito:663924961": {
@@ -6337,7 +6380,7 @@
 "p": 5990
 },
 "subito:666365754": {
-"d": "2026-12-23",
+"d": "2026-12-28",
 "p": 5990
 },
 "subito:666369175": {
@@ -6497,7 +6540,7 @@
 "p": 6990
 },
 "subito:669218154": {
-"d": "2026-12-24",
+"d": "2026-12-28",
 "p": 4300
 },
 "subito:669218582": {
@@ -7590,7 +7633,7 @@
 },
 "subito:672072755": {
 "d": "2026-12-28",
-"p": 5500
+"p": 5350
 },
 "subito:672079160": {
 "d": "2026-12-17",
@@ -8179,6 +8222,62 @@
 "subito:673281029": {
 "d": "2026-12-28",
 "p": 4700
+},
+"subito:673281669": {
+"d": "2026-12-28",
+"p": 4700
+},
+"subito:673282349": {
+"d": "2026-12-28",
+"p": 3500
+},
+"subito:673292873": {
+"d": "2026-12-28",
+"p": 6500
+},
+"subito:673302968": {
+"d": "2026-12-28",
+"p": 6500
+},
+"subito:673305599": {
+"d": "2026-12-28",
+"p": 7000
+},
+"subito:673306197": {
+"d": "2026-12-28",
+"p": 5000
+},
+"subito:673313628": {
+"d": "2026-12-28",
+"p": 6690
+},
+"subito:673313998": {
+"d": "2026-12-28",
+"p": 5100
+},
+"subito:673321149": {
+"d": "2026-12-28",
+"p": 6900
+},
+"subito:673323556": {
+"d": "2026-12-28",
+"p": 5000
+},
+"subito:673343101": {
+"d": "2026-12-28",
+"p": 4990
+},
+"subito:673343341": {
+"d": "2026-12-28",
+"p": 2000
+},
+"subito:673348864": {
+"d": "2026-12-28",
+"p": 5290
+},
+"subito:673356322": {
+"d": "2026-12-28",
+"p": 7000
 }
 }
 }
