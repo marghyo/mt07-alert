@@ -492,6 +492,10 @@
 "d": "2026-12-22",
 "k": "subito:672580054"
 },
+"2017|42|84": {
+"d": "2026-12-29",
+"k": "subito:673392533"
+},
 "2017|42|90": {
 "d": "2026-12-25",
 "k": "motoit:10119460"
@@ -511,6 +515,10 @@
 "2017|45|108": {
 "d": "2026-12-29",
 "k": "subito:673265405"
+},
+"2017|45|46": {
+"d": "2026-12-29",
+"k": "subito:673399391"
 },
 "2017|45|50": {
 "d": "2026-12-28",
@@ -755,6 +763,10 @@
 "2018|70|2": {
 "d": "2026-12-25",
 "k": "subito:659482235"
+},
+"2019|35|144": {
+"d": "2026-12-29",
+"k": "motoit:10200303"
 },
 "2019|35|90": {
 "d": "2026-12-29",
@@ -2077,7 +2089,7 @@
 "k": "motoit:10172066"
 },
 "2024|65|8": {
-"d": "2026-12-28",
+"d": "2026-12-29",
 "k": "subito:672388809"
 },
 "2024|66|13": {
@@ -2712,7 +2724,7 @@
 },
 "dealer:Aroni Moto": {
 "err": "ReadTimeout su https://www.aronimoto.it/index.php?id_category=5&controller=category&id_lang=1",
-"fails": 1,
+"fails": 2,
 "warned": false
 },
 "dealer:Beppe Moto": {
@@ -2760,7 +2772,8 @@
 "warned": false
 },
 "dealer:Harley-Davidson Gate32 Milano": {
-"fails": 0,
+"err": "ConnectionError su https://www.hd-gate32milano.com/usato-harley-davidson-milano/",
+"fails": 1,
 "warned": false
 },
 "dealer:Harley-Davidson Ravenna": {
@@ -2801,7 +2814,7 @@
 },
 "dealer:Moto & Sport": {
 "err": "ConnectionError su https://www.motoesport.it/ritiro-moto-e-scooter-usati-milano.htm",
-"fails": 1,
+"fails": 2,
 "warned": false
 },
 "dealer:Moto Albertin": {
@@ -2858,7 +2871,7 @@
 },
 "dealer:Sighel": {
 "err": "ConnectTimeout su https://sighel.it/veicoli-ad-uso-commerciale",
-"fails": 3,
+"fails": 4,
 "warned": false
 },
 "dealer:Somaschini moto": {
@@ -2895,7 +2908,7 @@
 },
 "dealer:Zanuso": {
 "err": "HTTP 403 su https://www.zanuso.com/usato/",
-"fails": 81,
+"fails": 82,
 "warned": true
 },
 "dealer:cGabrielli Moto SRL": {
@@ -2904,7 +2917,7 @@
 },
 "generic:Motomercato": {
 "err": "0 annunci trovati (layout cambiato?)",
-"fails": 55,
+"fails": 56,
 "warned": true
 },
 "subito": {
@@ -2913,7 +2926,7 @@
 }
 },
 "meta": {
-"motoit_full": "2026-12-29T03:39+00:00"
+"motoit_full": "2026-12-29T11:37+00:00"
 },
 "seeded": [
 "subito",
@@ -5801,6 +5814,18 @@
 "d": "2026-12-29",
 "p": 4990
 },
+"motoit:10200165": {
+"d": "2026-12-29",
+"p": 3900
+},
+"motoit:10200244": {
+"d": "2026-12-29",
+"p": 4190
+},
+"motoit:10200303": {
+"d": "2026-12-29",
+"p": 3500
+},
 "motoit:9340846": {
 "d": "2026-12-29",
 "p": 6500
@@ -7814,7 +7839,7 @@
 "p": 5200
 },
 "subito:672388809": {
-"d": "2026-12-28",
+"d": "2026-12-29",
 "p": 6500
 },
 "subito:672389995": {
@@ -8183,7 +8208,7 @@
 },
 "subito:673173820": {
 "d": "2026-12-29",
-"p": 6200
+"p": 5800
 },
 "subito:673199765": {
 "d": "2026-12-29",
@@ -8288,6 +8313,18 @@
 "subito:673378128": {
 "d": "2026-12-29",
 "p": 3900
+},
+"subito:673382834": {
+"d": "2026-12-29",
+"p": 6490
+},
+"subito:673392533": {
+"d": "2026-12-29",
+"p": 4190
+},
+"subito:673399391": {
+"d": "2026-12-29",
+"p": 4500
 }
 }
 }
