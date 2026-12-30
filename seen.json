@@ -1080,6 +1080,10 @@
 "d": "2026-12-12",
 "k": "subito:671501352"
 },
+"2021|40|152": {
+"d": "2026-12-30",
+"k": "subito:673567900"
+},
 "2021|49|50": {
 "d": "2026-12-30",
 "k": "motoit:10170782"
@@ -1833,7 +1837,7 @@
 "k": "subito:665264352"
 },
 "2024|280|3": {
-"d": "2026-12-25",
+"d": "2026-12-30",
 "k": "subito:640351649"
 },
 "2024|33|33": {
@@ -1919,6 +1923,10 @@
 "2024|60|13": {
 "d": "2026-12-30",
 "k": "motoit:10141273"
+},
+"2024|60|16": {
+"d": "2026-12-30",
+"k": "subito:673525507"
 },
 "2024|60|18": {
 "d": "2026-12-30",
@@ -2731,20 +2739,22 @@
 },
 "health": {
 "dealer:58 Rosso Bikers’ Store": {
-"fails": 0,
+"err": "HTTP 403 su https://58rosso.it/bici-usate/",
+"fails": 1,
 "warned": false
 },
 "dealer:Agostini Mandello": {
-"fails": 0,
+"err": "HTTP 403 su https://agostinimandello.com/promozioni-concessionaria-moto-guzzi-aprilia/",
+"fails": 1,
 "warned": false
 },
 "dealer:Aroni Moto": {
-"err": "ReadTimeout su https://www.aronimoto.it/index.php?id_category=5&controller=category&id_lang=1",
-"fails": 5,
+"fails": 0,
 "warned": false
 },
 "dealer:Beppe Moto": {
-"fails": 0,
+"err": "HTTP 403 su https://beppemoto.it/category/vetrina-usato/",
+"fails": 1,
 "warned": false
 },
 "dealer:Bike 'N' Roll": {
@@ -2760,7 +2770,8 @@
 "warned": false
 },
 "dealer:Cavamotor Racing": {
-"fails": 0,
+"err": "HTTP 403 su https://cavamotor.it/occasioni-moto-nuove-usate-ktm-beta-torino-biella",
+"fails": 1,
 "warned": false
 },
 "dealer:Cirw Line": {
@@ -2772,11 +2783,13 @@
 "warned": false
 },
 "dealer:Ferrando Motor Pisa": {
-"fails": 0,
+"err": "HTTP 403 su https://www.gruppoferrando.it/it/seconda-ruota/2/usato/3830/r-1200-st-",
+"fails": 1,
 "warned": false
 },
 "dealer:Ferrando motor": {
-"fails": 0,
+"err": "HTTP 403 su https://www.gruppoferrando.it/ricerca-moto.php?tipo=usato",
+"fails": 1,
 "warned": false
 },
 "dealer:G. Moto": {
@@ -2784,12 +2797,13 @@
 "warned": false
 },
 "dealer:Galvanone Moto": {
-"fails": 0,
+"err": "HTTP 403 su https://www.motogalvanone.it/moto-usate-2/",
+"fails": 1,
 "warned": false
 },
 "dealer:Harley-Davidson Gate32 Milano": {
 "err": "ConnectionError su https://www.hd-gate32milano.com/usato-harley-davidson-milano/",
-"fails": 4,
+"fails": 5,
 "warned": false
 },
 "dealer:Harley-Davidson Ravenna": {
@@ -2797,15 +2811,18 @@
 "warned": false
 },
 "dealer:Harley-Davidson Torino": {
-"fails": 0,
+"err": "HTTP 403 su https://harley-davidson-torino.it/annunci-categoria/moto-usate/",
+"fails": 1,
 "warned": false
 },
 "dealer:Harley-Davidson Vicenza": {
-"fails": 0,
+"err": "HTTP 403 su https://www.harleydavidsonvicenza.com/tipologia/usato/",
+"fails": 1,
 "warned": false
 },
 "dealer:Imperia Moto": {
-"fails": 0,
+"err": "HTTP 403 su https://imperiamoto.it/moto/?make=usato",
+"fails": 1,
 "warned": false
 },
 "dealer:KTM Farioli": {
@@ -2821,11 +2838,13 @@
 "warned": false
 },
 "dealer:Meca Motor S.r.l.": {
-"fails": 0,
+"err": "HTTP 403 su https://www.mecamotor.it/acquista-una-moto-usata/",
+"fails": 1,
 "warned": false
 },
 "dealer:MosoStar": {
-"fails": 0,
+"err": "HTTP 403 su https://www.motostar.it/promozioni-e-offerte/",
+"fails": 1,
 "warned": false
 },
 "dealer:Moto & Sport": {
@@ -2833,7 +2852,8 @@
 "warned": false
 },
 "dealer:Moto Albertin": {
-"fails": 0,
+"err": "HTTP 403 su https://www.motoalbertin.it/1/moto_usate_856384.html",
+"fails": 1,
 "warned": false
 },
 "dealer:Moto GP Firenze": {
@@ -2845,7 +2865,8 @@
 "warned": false
 },
 "dealer:Motorbike Center": {
-"fails": 0,
+"err": "HTTP 403 su https://www.motorbikecenter.it/moto-usate",
+"fails": 1,
 "warned": false
 },
 "dealer:Nortech Moto": {
@@ -2854,7 +2875,7 @@
 },
 "dealer:Northern Growl Garage": {
 "err": "SSLError su https://www.northerngrowlgarage.com/harley-davidson-usate/",
-"fails": 1,
+"fails": 2,
 "warned": false
 },
 "dealer:Piazza Cicli": {
@@ -2866,15 +2887,18 @@
 "warned": false
 },
 "dealer:QuadTeca": {
-"fails": 0,
+"err": "HTTP 403 su https://quadteca.it/shop/veicoli-usati/scooter-usati/zontes-350-d/",
+"fails": 1,
 "warned": false
 },
 "dealer:Radicimoto": {
-"fails": 0,
+"err": "HTTP 403 su http://www.radicimoto.it/usato.html",
+"fails": 1,
 "warned": false
 },
 "dealer:Ricci Moto": {
-"fails": 0,
+"err": "HTTP 403 su https://riccimoto.it/proposte-moto?condition=moto-usate",
+"fails": 1,
 "warned": false
 },
 "dealer:Royal Enfield": {
@@ -2887,7 +2911,7 @@
 },
 "dealer:Sighel": {
 "err": "ConnectTimeout su https://sighel.it/veicoli-ad-uso-commerciale",
-"fails": 7,
+"fails": 8,
 "warned": false
 },
 "dealer:Somaschini moto": {
@@ -2915,16 +2939,18 @@
 "warned": false
 },
 "dealer:V-Motors": {
-"fails": 0,
+"err": "HTTP 403 su https://vmotors.it/site/usato",
+"fails": 1,
 "warned": false
 },
 "dealer:Valter Moto": {
-"fails": 0,
+"err": "HTTP 403 su https://valtermotogroup.com/usato-e-km-zero/",
+"fails": 1,
 "warned": false
 },
 "dealer:Zanuso": {
 "err": "HTTP 403 su https://www.zanuso.com/usato/",
-"fails": 85,
+"fails": 86,
 "warned": true
 },
 "dealer:cGabrielli Moto SRL": {
@@ -2933,7 +2959,7 @@
 },
 "generic:Motomercato": {
 "err": "0 annunci trovati (layout cambiato?)",
-"fails": 59,
+"fails": 60,
 "warned": true
 },
 "subito": {
@@ -2942,7 +2968,7 @@
 }
 },
 "meta": {
-"motoit_full": "2026-12-30T07:15+00:00"
+"motoit_full": "2026-12-30T15:13+00:00"
 },
 "seeded": [
 "subito",
@@ -5854,6 +5880,10 @@
 "d": "2026-12-30",
 "p": 6990
 },
+"motoit:10200678": {
+"d": "2026-12-30",
+"p": 3900
+},
 "motoit:10200697": {
 "d": "2026-12-30",
 "p": 7800
@@ -6019,7 +6049,7 @@
 "p": 7999
 },
 "subito:640351649": {
-"d": "2026-12-25",
+"d": "2026-12-30",
 "p": 27980
 },
 "subito:641573172": {
@@ -7107,8 +7137,8 @@
 "p": 5200
 },
 "subito:671264516": {
-"d": "2026-12-27",
-"p": 7700
+"d": "2026-12-30",
+"p": 7650
 },
 "subito:671267313": {
 "d": "2026-12-10",
@@ -8020,7 +8050,7 @@
 },
 "subito:672666869": {
 "d": "2026-12-30",
-"p": 7000
+"p": 6700
 },
 "subito:672674054": {
 "d": "2026-12-24",
@@ -8381,6 +8411,26 @@
 "subito:673517962": {
 "d": "2026-12-30",
 "p": 6490
+},
+"subito:673524853": {
+"d": "2026-12-30",
+"p": 6599
+},
+"subito:673525507": {
+"d": "2026-12-30",
+"p": 5999
+},
+"subito:673526533": {
+"d": "2026-12-30",
+"p": 7190
+},
+"subito:673526549": {
+"d": "2026-12-30",
+"p": 7999
+},
+"subito:673567900": {
+"d": "2026-12-30",
+"p": 4000
 }
 }
 }
