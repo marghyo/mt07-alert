@@ -712,6 +712,10 @@
 "d": "2026-12-06",
 "k": "subito:670850310"
 },
+"2018|50|44": {
+"d": "2026-12-31",
+"k": "subito:652367034"
+},
 "2018|50|50": {
 "d": "2026-12-31",
 "k": "motoit:10083776"
@@ -917,7 +921,7 @@
 "k": "motoit:10137658"
 },
 "2019|58|39": {
-"d": "2026-12-30",
+"d": "2026-12-31",
 "k": "autoscout24:d180a9e8-a8c6-4ffd-91b8-11f19ae01784"
 },
 "2019|58|67": {
@@ -2867,8 +2871,7 @@
 "warned": false
 },
 "dealer:Moto & Sport": {
-"err": "ConnectionError su https://www.motoesport.it/ritiro-moto-e-scooter-usati-milano.htm",
-"fails": 1,
+"fails": 0,
 "warned": false
 },
 "dealer:Moto Albertin": {
@@ -2925,7 +2928,7 @@
 },
 "dealer:Sighel": {
 "err": "ConnectTimeout su https://sighel.it/veicoli-ad-uso-commerciale",
-"fails": 10,
+"fails": 11,
 "warned": false
 },
 "dealer:Somaschini moto": {
@@ -2962,7 +2965,7 @@
 },
 "dealer:Zanuso": {
 "err": "HTTP 403 su https://www.zanuso.com/usato/",
-"fails": 88,
+"fails": 89,
 "warned": true
 },
 "dealer:cGabrielli Moto SRL": {
@@ -2971,7 +2974,7 @@
 },
 "generic:Motomercato": {
 "err": "0 annunci trovati (layout cambiato?)",
-"fails": 62,
+"fails": 63,
 "warned": true
 },
 "subito": {
@@ -2980,7 +2983,7 @@
 }
 },
 "meta": {
-"motoit_full": "2026-12-31T01:47+00:00"
+"motoit_full": "2026-12-31T08:44+00:00"
 },
 "seeded": [
 "subito",
@@ -3361,7 +3364,7 @@
 "p": 6000
 },
 "autoscout24:d180a9e8-a8c6-4ffd-91b8-11f19ae01784": {
-"d": "2026-12-30",
+"d": "2026-12-31",
 "p": 5800
 },
 "autoscout24:d1cca303-d10f-464b-ade4-f488119962da": {
@@ -5924,6 +5927,10 @@
 "d": "2026-12-31",
 "p": 5999
 },
+"motoit:10201571": {
+"d": "2026-12-31",
+"p": 4990
+},
 "motoit:9340846": {
 "d": "2026-12-31",
 "p": 6500
@@ -6006,7 +6013,7 @@
 },
 "motoit:9884788": {
 "d": "2026-12-31",
-"p": 6790
+"p": 6490
 },
 "motoit:9986937": {
 "d": "2026-12-31",
@@ -6119,6 +6126,10 @@
 "subito:652237510": {
 "d": "2026-12-17",
 "p": 6000
+},
+"subito:652367034": {
+"d": "2026-12-31",
+"p": 5000
 },
 "subito:652551195": {
 "d": "2026-12-20",
@@ -6497,7 +6508,7 @@
 "p": 7490
 },
 "subito:666253543": {
-"d": "2026-12-25",
+"d": "2026-12-31",
 "p": 5990
 },
 "subito:666253705": {
@@ -8499,6 +8510,14 @@
 "subito:673605883": {
 "d": "2026-12-31",
 "p": 5250
+},
+"subito:673619189": {
+"d": "2026-12-31",
+"p": 6490
+},
+"subito:673619879": {
+"d": "2026-12-31",
+"p": 4600
 }
 }
 }
