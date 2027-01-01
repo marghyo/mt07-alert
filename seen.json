@@ -2117,7 +2117,7 @@
 "k": "motoit:10149400"
 },
 "2024|65|20": {
-"d": "2026-12-26",
+"d": "2027-01-01",
 "k": "autoscout24:6cacf262-6c70-4f88-adb6-6dec18d93440"
 },
 "2024|65|22": {
@@ -2769,7 +2769,7 @@
 "k": "subito:671238271"
 },
 "2026|75|23": {
-"d": "2026-12-25",
+"d": "2027-01-01",
 "k": "subito:665342418"
 },
 "2026|75|3": {
@@ -2895,8 +2895,7 @@
 "warned": false
 },
 "dealer:Moto & Sport": {
-"err": "ConnectionError su https://www.motoesport.it/ritiro-moto-e-scooter-usati-milano.htm",
-"fails": 3,
+"fails": 0,
 "warned": false
 },
 "dealer:Moto Albertin": {
@@ -2953,7 +2952,7 @@
 },
 "dealer:Sighel": {
 "err": "ConnectTimeout su https://sighel.it/veicoli-ad-uso-commerciale",
-"fails": 14,
+"fails": 15,
 "warned": false
 },
 "dealer:Somaschini moto": {
@@ -2990,7 +2989,7 @@
 },
 "dealer:Zanuso": {
 "err": "HTTP 403 su https://www.zanuso.com/usato/",
-"fails": 92,
+"fails": 93,
 "warned": true
 },
 "dealer:cGabrielli Moto SRL": {
@@ -2999,7 +2998,7 @@
 },
 "generic:Motomercato": {
 "err": "0 annunci trovati (layout cambiato?)",
-"fails": 66,
+"fails": 67,
 "warned": true
 },
 "subito": {
@@ -3008,7 +3007,7 @@
 }
 },
 "meta": {
-"motoit_full": "2027-01-01T02:57+00:00"
+"motoit_full": "2027-01-01T10:38+00:00"
 },
 "seeded": [
 "subito",
@@ -6245,7 +6244,7 @@
 "p": 6990
 },
 "subito:661238245": {
-"d": "2026-12-25",
+"d": "2027-01-01",
 "p": 6500
 },
 "subito:661727221": {
@@ -6277,7 +6276,7 @@
 "p": 4200
 },
 "subito:663014546": {
-"d": "2026-12-26",
+"d": "2027-01-01",
 "p": 6490
 },
 "subito:663077481": {
@@ -6429,7 +6428,7 @@
 "p": 5990
 },
 "subito:665342418": {
-"d": "2026-12-25",
+"d": "2027-01-01",
 "p": 7490
 },
 "subito:665529098": {
@@ -8229,7 +8228,7 @@
 "p": 4500
 },
 "subito:672860792": {
-"d": "2026-12-25",
+"d": "2027-01-01",
 "p": 6700
 },
 "subito:672873930": {
@@ -8587,6 +8586,10 @@
 "subito:673682333": {
 "d": "2027-01-01",
 "p": 7000
+},
+"subito:673688551": {
+"d": "2027-01-01",
+"p": 6490
 }
 }
 }
