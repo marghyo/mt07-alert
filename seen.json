@@ -865,7 +865,7 @@
 "k": "motoit:10028101"
 },
 "2019|50|54": {
-"d": "2026-12-26",
+"d": "2027-01-02",
 "k": "subito:663077481"
 },
 "2019|50|62": {
@@ -2177,7 +2177,7 @@
 "k": "subito:666559720"
 },
 "2024|66|51": {
-"d": "2026-12-27",
+"d": "2027-01-02",
 "k": "subito:665218745"
 },
 "2024|67|26": {
@@ -2807,13 +2807,11 @@
 },
 "health": {
 "dealer:58 Rosso Bikers’ Store": {
-"err": "HTTP 403 su https://58rosso.it/bici-usate/",
-"fails": 2,
+"fails": 0,
 "warned": false
 },
 "dealer:Agostini Mandello": {
-"err": "HTTP 403 su https://agostinimandello.com/promozioni-concessionaria-moto-guzzi-aprilia/",
-"fails": 2,
+"fails": 0,
 "warned": false
 },
 "dealer:Aroni Moto": {
@@ -2821,8 +2819,7 @@
 "warned": false
 },
 "dealer:Beppe Moto": {
-"err": "HTTP 403 su https://beppemoto.it/category/vetrina-usato/",
-"fails": 2,
+"fails": 0,
 "warned": false
 },
 "dealer:Bike 'N' Roll": {
@@ -2838,8 +2835,7 @@
 "warned": false
 },
 "dealer:Cavamotor Racing": {
-"err": "HTTP 403 su https://cavamotor.it/occasioni-moto-nuove-usate-ktm-beta-torino-biella",
-"fails": 2,
+"fails": 0,
 "warned": false
 },
 "dealer:Cirw Line": {
@@ -2851,13 +2847,11 @@
 "warned": false
 },
 "dealer:Ferrando Motor Pisa": {
-"err": "HTTP 403 su https://www.gruppoferrando.it/it/seconda-ruota/2/usato/3830/r-1200-st-",
-"fails": 2,
+"fails": 0,
 "warned": false
 },
 "dealer:Ferrando motor": {
-"err": "HTTP 403 su https://www.gruppoferrando.it/ricerca-moto.php?tipo=usato",
-"fails": 2,
+"fails": 0,
 "warned": false
 },
 "dealer:G. Moto": {
@@ -2865,13 +2859,11 @@
 "warned": false
 },
 "dealer:Galvanone Moto": {
-"err": "HTTP 403 su https://www.motogalvanone.it/moto-usate-2/",
-"fails": 2,
+"fails": 0,
 "warned": false
 },
 "dealer:Harley-Davidson Gate32 Milano": {
-"err": "HTTP 403 su https://www.hd-gate32milano.com/usato-harley-davidson-milano/",
-"fails": 2,
+"fails": 0,
 "warned": false
 },
 "dealer:Harley-Davidson Ravenna": {
@@ -2879,18 +2871,15 @@
 "warned": false
 },
 "dealer:Harley-Davidson Torino": {
-"err": "HTTP 403 su https://harley-davidson-torino.it/annunci-categoria/moto-usate/",
-"fails": 2,
+"fails": 0,
 "warned": false
 },
 "dealer:Harley-Davidson Vicenza": {
-"err": "HTTP 403 su https://www.harleydavidsonvicenza.com/tipologia/usato/",
-"fails": 2,
+"fails": 0,
 "warned": false
 },
 "dealer:Imperia Moto": {
-"err": "HTTP 403 su https://imperiamoto.it/moto/?make=usato",
-"fails": 2,
+"fails": 0,
 "warned": false
 },
 "dealer:KTM Farioli": {
@@ -2906,22 +2895,20 @@
 "warned": false
 },
 "dealer:Meca Motor S.r.l.": {
-"err": "HTTP 403 su https://www.mecamotor.it/acquista-una-moto-usata/",
-"fails": 2,
-"warned": false
-},
-"dealer:MosoStar": {
-"err": "HTTP 403 su https://www.motostar.it/promozioni-e-offerte/",
-"fails": 2,
-"warned": false
-},
-"dealer:Moto & Sport": {
 "fails": 0,
 "warned": false
 },
+"dealer:MosoStar": {
+"fails": 0,
+"warned": false
+},
+"dealer:Moto & Sport": {
+"err": "ConnectionError su https://www.motoesport.it/ritiro-moto-e-scooter-usati-milano.htm",
+"fails": 1,
+"warned": false
+},
 "dealer:Moto Albertin": {
-"err": "HTTP 403 su https://www.motoalbertin.it/1/moto_usate_856384.html",
-"fails": 2,
+"fails": 0,
 "warned": false
 },
 "dealer:Moto GP Firenze": {
@@ -2933,8 +2920,7 @@
 "warned": false
 },
 "dealer:Motorbike Center": {
-"err": "HTTP 403 su https://www.motorbikecenter.it/moto-usate",
-"fails": 2,
+"fails": 0,
 "warned": false
 },
 "dealer:Nortech Moto": {
@@ -2942,8 +2928,7 @@
 "warned": false
 },
 "dealer:Northern Growl Garage": {
-"err": "SSLError su https://www.northerngrowlgarage.com/harley-davidson-usate/",
-"fails": 2,
+"fails": 0,
 "warned": false
 },
 "dealer:Piazza Cicli": {
@@ -2955,18 +2940,15 @@
 "warned": false
 },
 "dealer:QuadTeca": {
-"err": "HTTP 403 su https://quadteca.it/shop/veicoli-usati/scooter-usati/zontes-350-d/",
-"fails": 2,
+"fails": 0,
 "warned": false
 },
 "dealer:Radicimoto": {
-"err": "HTTP 403 su http://www.radicimoto.it/usato.html",
-"fails": 2,
+"fails": 0,
 "warned": false
 },
 "dealer:Ricci Moto": {
-"err": "HTTP 403 su https://riccimoto.it/proposte-moto?condition=moto-usate",
-"fails": 2,
+"fails": 0,
 "warned": false
 },
 "dealer:Royal Enfield": {
@@ -2979,7 +2961,7 @@
 },
 "dealer:Sighel": {
 "err": "ConnectTimeout su https://sighel.it/veicoli-ad-uso-commerciale",
-"fails": 17,
+"fails": 18,
 "warned": false
 },
 "dealer:Somaschini moto": {
@@ -3007,18 +2989,16 @@
 "warned": false
 },
 "dealer:V-Motors": {
-"err": "HTTP 403 su https://vmotors.it/site/usato",
-"fails": 2,
+"fails": 0,
 "warned": false
 },
 "dealer:Valter Moto": {
-"err": "HTTP 403 su https://valtermotogroup.com/usato-e-km-zero/",
-"fails": 2,
+"fails": 0,
 "warned": false
 },
 "dealer:Zanuso": {
 "err": "HTTP 403 su https://www.zanuso.com/usato/",
-"fails": 95,
+"fails": 96,
 "warned": true
 },
 "dealer:cGabrielli Moto SRL": {
@@ -3027,7 +3007,7 @@
 },
 "generic:Motomercato": {
 "err": "0 annunci trovati (layout cambiato?)",
-"fails": 69,
+"fails": 70,
 "warned": true
 },
 "subito": {
@@ -3036,7 +3016,7 @@
 }
 },
 "meta": {
-"motoit_full": "2027-01-02T00:08+00:00"
+"motoit_full": "2027-01-02T05:57+00:00"
 },
 "seeded": [
 "subito",
@@ -3501,7 +3481,7 @@
 "p": 5700
 },
 "dealer:Beppe Moto:https://beppemoto.it/vetrina-usato/yamaha-mt-07": {
-"d": "2027-01-01",
+"d": "2027-01-02",
 "p": null
 },
 "dealer:Bientinesi:https://gruppobientinesi.it/yamaha/yamaha-mt-07/veicolo/2438": {
@@ -3509,11 +3489,11 @@
 "p": 6800
 },
 "dealer:Cavamotor Racing:https://cavamotor.it/occasioni/349/mt07-my2023": {
-"d": "2027-01-01",
+"d": "2027-01-02",
 "p": 6000
 },
 "dealer:Ferrando motor:https://gruppoferrando.it/it/seconda-ruota/2/usato/5153/mt-07-": {
-"d": "2027-01-01",
+"d": "2027-01-02",
 "p": 6750
 },
 "generic:Dueruote:https://dueruote.it/moto-usate/annuncio/yamaha-mt-07-86369": {
@@ -6097,7 +6077,7 @@
 "p": 5750
 },
 "subito:589898696": {
-"d": "2026-12-25",
+"d": "2027-01-02",
 "p": 7999
 },
 "subito:592495617": {
@@ -6153,7 +6133,7 @@
 "p": 7990
 },
 "subito:637973664": {
-"d": "2026-12-25",
+"d": "2027-01-02",
 "p": 7999
 },
 "subito:638098786": {
@@ -6313,7 +6293,7 @@
 "p": 6490
 },
 "subito:663077481": {
-"d": "2026-12-26",
+"d": "2027-01-02",
 "p": 4950
 },
 "subito:663233849": {
@@ -6401,7 +6381,7 @@
 "p": 5790
 },
 "subito:665218745": {
-"d": "2026-12-25",
+"d": "2027-01-02",
 "p": 6600
 },
 "subito:665225751": {
@@ -6409,7 +6389,7 @@
 "p": 6600
 },
 "subito:665230642": {
-"d": "2026-12-26",
+"d": "2027-01-02",
 "p": 5890
 },
 "subito:665249136": {
@@ -6457,7 +6437,7 @@
 "p": 5900
 },
 "subito:665330117": {
-"d": "2026-12-25",
+"d": "2027-01-02",
 "p": 5990
 },
 "subito:665342418": {
@@ -6693,7 +6673,7 @@
 "p": 6900
 },
 "subito:668111602": {
-"d": "2026-12-26",
+"d": "2027-01-02",
 "p": 7599
 },
 "subito:668124530": {
@@ -7469,7 +7449,7 @@
 "p": 7999
 },
 "subito:671513415": {
-"d": "2026-12-25",
+"d": "2027-01-02",
 "p": 7999
 },
 "subito:671515403": {
@@ -8631,6 +8611,10 @@
 "subito:673718702": {
 "d": "2027-01-02",
 "p": 4500
+},
+"subito:673758516": {
+"d": "2027-01-02",
+"p": 6490
 }
 }
 }
